@@ -35,117 +35,116 @@
 #
 # Programas específicos de Mollet
 #
-0,1,1,0,Deute public interior
-1,3,0,0,Serveis generals seguretat i protecció civil
-1,3,2,0,Seguretat ciutadana
-1,3,3,0,Unitat de trànsit i mobilitat segura
-1,3,3,1,Educació viària
-1,3,4,2,Pla de mobilitat
-1,3,5,0,Protecció civil
-1,5,0,0,Serveis generals territorials
-1,5,0,1,Serveis generals d'obres
-1,5,0,2,Inspecció serveis territorials
-1,5,1,1,Gestió urbanística
-1,5,1,5,Serveis generals planificació territorial estratègica
-1,5,2,0,Habitatge
-1,5,3,0,Vies públiques i mobilitat
-1,5,3,3,Brigada d'obres i manteniments
-1,5,5,0,Manteniment de l'espai públic
-1,6,1,0,Proveïment d'aigües
-1,6,1,2,Manteniment del clicle de l'aigua
-1,6,2,1,Recollida de residus
-1,6,3,0,Neteja viària
-1,6,5,0,Enllumenat públic
-1,6,5,1,Projecte 50-50
-1,7,0,0,Serveis generals de justícia ambiental i paisatge urbà
-1,7,1,0,Parcs i jardins
-1,7,2,0,Qualitat ambiental i medi ambient
-1,7,2,3,Qualitat urbana
-1,7,2,4,Gestió energètica i sostenibilitat
-1,7,2,5,Promoció ambiental
-1,7,2,6,Programa d'eficiència energètica
-2,3,1,0,Acció social
-2,3,1,1,Solidaritat
-2,3,1,6,Promoció de la dona i igualtat de gènere
-2,3,1,7,Acció veïnal
-2,3,1,8,Dinamització gent gran
-2,3,1,9,Pla local de civisme
+0,1,1,0,Deuda pública
+1,3,0,0,Servicios generales seguridad y protección civil
+1,3,2,0,Seguridad ciudadana
+1,3,3,0,Unidad de tráfico y movilidad segura
+1,3,3,1,Educación vial
+1,3,4,2,Plan de movilidad
+1,3,5,0,Protección civil
+1,5,0,0,Servicios generales territoriales
+1,5,0,1,Servicios generales de obras
+1,5,0,2,Inspección servicios territoriales
+1,5,1,1,Gestión urbanística
+1,5,1,5,Servicios generales planificación territorial estratégica
+1,5,2,0,Vivienda
+1,5,3,0,Vías públicas y movilidad
+1,5,3,3,Brigada de obras y mantenimiento
+1,5,5,0,Mantenimiento del espacio público
+1,6,1,0,Abastecimiento de aguas
+1,6,1,2,Mantenimiento del ciclo del agua
+1,6,2,1,Recogida de residuos
+1,6,3,0,Limpieza viaria
+1,6,5,0,Alumbrado público
+1,6,5,1,Proyecto 50-50
+1,7,0,0,Servicios generales de justicia ambiental y paisaje urbano
+1,7,1,0,Parques y jardines
+1,7,2,0,Calidad ambiental y medio ambiente
+1,7,2,3,Calidad urbana
+1,7,2,4,Gestión energética y sostenibilidad
+1,7,2,5,Promoción ambiental
+1,7,2,6,Programa de eficiencia energética
+2,3,1,0,Acción social
+2,3,1,1,Solidaridad
+2,3,1,6,Promoción de la mujer e igualdad de género
+2,3,1,7,Acción vecinal
+2,3,1,8,Dinamización de personas mayores
+2,3,1,9,Plan local de civismo
 2,4,1,1,EMFO S.L.
-2,4,1,2,Serveis generals dinamització econòmica
-2,4,1,3,Projectes Europeus
-2,4,1,5,Projecte Economia Circular (Mollet Hub)
-2,4,1,6,Consell Economic i Social
-3,1,1,0,Serveis generals de sanitat
-3,1,1,1,"Serveis generals de desinfecció, desinsectació i desratització"
-3,1,3,0,Respecte i benestar animal
-3,2,0,0,Serveis generals educació
-3,2,0,1,Institut Municipal d'Educació
-3,2,3,0,Escoles
-3,2,3,1,Institut Municipal de Discapacitats
-3,2,7,1,Promoció juvenil
-3,2,7,2,Promoció cívica
-3,2,7,4,Pressupostos participatius
-3,3,0,0,Serveis generals serveis personals
-3,3,2,1,Biblioteques
-3,3,2,2,Arxiu
-3,3,3,0,Fundació Municipal Joan Abelló
-3,3,3,1,Equipaments cívics
-3,3,4,0,Serveis generals de cultura
-3,3,4,1,Activitats culturals
-3,3,4,2,Edificis culturals
-3,3,4,3,"Publicació, recerca i divulgació"
-3,3,4,4,Normalització lingüística
-3,3,4,5,Promoció cultural
-3,3,4,6,Programa Arts i Escena
-3,3,8,0,Festes
-3,4,0,0,Serveis generals esports
-3,4,1,0,Promoció esportiva
-3,4,1,1,Activitats esportives
-3,4,2,0,Instal·lacions esportives
-4,2,2,0,Promoció industrial
-4,3,1,1,Activitats firals
-4,3,1,2,MercaMollet S.L.
-4,3,1,4,Pla integral comercial
-4,3,2,0,Serveis generals de turisme
+2,4,1,2,Servicios generales dinamización económica
+2,4,1,3,Proyectos europeos
+2,4,1,5,Proyecto Economía Circular (Mollet Hub)
+2,4,1,6,Consejo Económico y Social
+3,1,1,0,Servicios generales de sanidad
+3,1,1,1,"Servicios generales de desinfección, desinsectación y desratización"
+3,1,3,0,Respeto y bienestar animal
+3,2,0,0,Servicios generales educación
+3,2,0,1,Instituto Municipal de Educación
+3,2,3,0,Escuelas
+3,2,3,1,Instituto Municipal de Discapacitados
+3,2,7,1,Promoción juvenil
+3,2,7,2,Promoción cívica
+3,2,7,4,Presupuestos participativos
+3,3,0,0,Servicios generales servicios personales
+3,3,2,1,Bibliotecas
+3,3,2,2,Archivo
+3,3,3,0,Fundación Municipal Joan Abelló
+3,3,3,1,Equipamientos cívicos
+3,3,4,0,Servicios generales de cultura
+3,3,4,1,Actividades culturales
+3,3,4,2,Edificios culturales
+3,3,4,3,"Publicación, investigación y divulgación"
+3,3,4,4,Normalización lingüística
+3,3,4,5,Promoción cultural
+3,3,4,6,Programa Artes y Escena
+3,3,8,0,Fiestas
+3,4,0,0,Servicios generales deportes
+3,4,1,0,Promoción deportiva
+3,4,1,1,Actividades deportivas
+3,4,2,0,Instalaciones deportivas
+4,2,2,0,Promoción industrial
+4,3,1,1,Actividades feriales
+4,3,1,2,Mercamollet S.L.
+4,3,1,4,Plan integral comercial
+4,3,2,0,Servicios generales de turismo
 4,3,3,0,Mollet Impulsa S.L.
-4,4,1,0,Transport terrestre
-4,6,2,0,Planificació estratègica
+4,4,1,0,Transporte terrestre
+4,6,2,0,Planificación estratégica
 4,6,2,1,Agenda 2030
-4,6,3,1,Planificació estratègica
-4,9,1,0,Comunicacions
-4,9,1,1,Tecnologies i comunicacions
-4,9,1,2,Imatge i arts gràfiques
-4,9,1,3,Mollet Comunicació S.L.
-4,9,1,4,Comunicació i premsa
-4,9,2,0,Plataforma electrònica serveis empresarials
-4,9,3,0,Serveis generals de consum
-9,1,2,0,Òrgans de govern
-9,1,2,1,Alcadia
-9,1,2,2,Grups polítics municipals
-9,1,2,3,Càrrecs electes
-9,1,2,4,Síndic personer
-9,2,0,0,Serveis generals contractació i compres
-9,2,0,1,Parc mòbil
-9,2,0,2,Serveis generals i planificació
-9,2,0,3,Eleccions
+4,6,3,1,Planificación estratégica
+4,9,1,0,Comunicaciones
+4,9,1,1,Tecnología y comunicaciones
+4,9,1,2,Imagen y artes gráficas
+4,9,1,3,Mollet Comunicación S.L.
+4,9,1,4,Comunicación y prensa
+4,9,2,0,Plataforma electrónica servicios empresariales
+4,9,3,0,Servicios generales de consumo
+9,1,2,0,Órganos de gobierno
+9,1,2,1,Alcaldía
+9,1,2,2,Grupos políticos municipales
+9,1,2,3,Cargos electos
+9,1,2,4,Síndic
+9,2,0,0,Servicios generales contratación y compras
+9,2,0,1,Parque móvil
+9,2,0,2,Servicios generales y planificación
+9,2,0,3,Elecciones
 9,2,0,4,Secretaria
-9,2,0,5,Serveis jurídics
-9,2,0,6,Organització i recursos humans
-9,2,0,7,Empresas municipals i organismes autònoms
-9,2,3,0,Empresas municipals i organismes autònoms
-9,2,4,0,Serveis generals d'acció institucional i participació
-9,2,4,1,Pressupostos participatius
-9,2,4,2,Participació
-9,2,5,0,Informació i atenció ciutadana
-9,2,5,1,Relacions institucionals i protocol
-9,2,5,1,Relacions instituticionals i protocol
-9,2,5,2,Qualitat dels serveis
-9,2,9,0,Imprevistos i funcions no classificades
-9,2,9,1,Despeses generals
-9,3,1,0,Serveis generals d'economia
-9,3,1,5,Intervenció
-9,3,2,0,Gestió tributària
-9,3,3,0,Gestió del patrimoni
-9,3,3,1,Edificis administratius
-9,3,4,0,Tresoreria
-9,3,4,1,Gestió del deute
+9,2,0,5,Servicios jurídicos
+9,2,0,6,Organización y recursos humanos
+9,2,0,7,Empresas municipales y organismos Autónomos
+9,2,3,0,Empresas municipales y organismos Autónomos
+9,2,4,0,Servicios generales de acción institucional y participación
+9,2,4,1,Presupuestos participativos
+9,2,4,2,Participación
+9,2,5,0,Información y atención ciudadana
+9,2,5,1,Relaciones institucionales y protocolo
+9,2,5,2,Calidad de los servicios
+9,2,9,0,Imprevistos y funciones no clasificadas
+9,2,9,1,Gastos generales
+9,3,1,0,Servicios generales de economía
+9,3,1,5,Intervención
+9,3,2,0,Gestión Tributaria
+9,3,3,0,Gestión del patrimonio
+9,3,3,1,Edificios administrativos
+9,3,4,0,Tesorería
+9,3,4,1,Gestión de la deuda
