@@ -137,7 +137,7 @@ COOKIES_URL = 'https://www.molletvalles.cat/politica-de-cookies/'
 # ----------------------
 
 # Programmes to feature as example in home page.
-FEATURED_PROGRAMMES = ['1621', '1710', '3380', '2410', '3110']
+FEATURED_PROGRAMMES = ['1621', '1610', '3231', '1320', '2310']
 
 # Number of programmes to feature in home page. Default: 3
 # NUMBER_OF_FEATURED_PROGRAMMES = 3
