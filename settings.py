@@ -152,33 +152,47 @@ OVERVIEW_USE_NEW_VIS = True
 OVERVIEW_INCOME_NODES = [
                           {
                             'nodes': [['11', '113']],
-                            'label': 'Impuesto a bienes inmuebles de naturaleza urbana',
+                            'label.ca': 'Sobre immobles urbans',
+                            'label.es': 'Sobre inmuebles urbanos',
                             'link_id': '11'
-                          },
-                          {
-                            'nodes': [['30', '300']],
-                            'label': 'Servicio de abastecimiento de agua',
-                            'link_id': '30'
-                          },
-                          '42', '45',
-                          {
-                            'nodes': [['29', '293']],
-                            'label': 'Impuesto general indirecto canario (IGIC)',
-                            'link_id': '29'
                           },
                           {
                             'nodes': [['11', '115']],
-                            'label': 'Impuesto sobre vehículos de tracción mecánica',
+                            'label.es': 'Impuesto sobre vehículos de tracción mecánica',
+                            'label.ca': 'Impost sobre vehicles de tracció mecànica',
                             'link_id': '11'
                           },
                           {
+                            'nodes': [['11', '112'], ['11', '115'], ['11', '116']],
+                            'label.ca': 'Resta impostos directes',
+                            'label.es': 'Resto de impuestos directos',
+                            'link_id': '11'
+                          },
+                          {
+                            'nodes': '42',
+                            'label.ca': 'De l\'Administració de l\'Estat',
+                            'label.es': 'De la Administración del Estado',
+                            'link_id': '42'
+                          },
+                          {
+                            'nodes': ['45', '75'],
+                            'label.ca': 'De comunitats autònomes',
+                            'label.es': 'De Comunidades Autónomas'
+                          },
+                          '13',
+                          {
                             'nodes': [['30', '302']],
-                            'label': 'Servicio de recogida de basuras',
-                            'link_id': '30'
+                            'label.ca': 'Servei de recollida d\'escombraries',
+                            'label.es': 'Servicio de recogida de basuras'
+                          },
+                          {
+                            'nodes': ['55', '31', '32', '33', '34', '38', '39'],
+                            'label.ca': 'Taxes, preus públics i altres ingressos',
+                            'label.es': 'Tasas, concesiones y otros ingresos'
                           },
                         ]
 
-OVERVIEW_EXPENSE_NODES = ['16', '13', '92', '15', '33', '23', '34', '17', '32']
+OVERVIEW_EXPENSE_NODES = ['16', '13', '92', '15', '33', '23', '17', '32', '93']
 
 # How much padding between Sankey nodes. Default: 2 (Optional)
 # OVERVIEW_NODE_PADDING = 2
