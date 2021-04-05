@@ -2,6 +2,14 @@
 // Colors
 // -------------
 
+// Custom (to be used)
+$molletGreen: #71b222;
+$molletYellow: #ffcc00;
+$molletBlue: #518cc4;
+$molletRed: #e64415;
+
+$molletHiglight: #268CB2;
+
 $gray-base:             #000 !default;
 $gray-darker:           lighten($gray-base, 13.5%) !default; // #222
 $gray-dark:             lighten($gray-base, 20%) !default;   // #333
@@ -12,9 +20,12 @@ $gray-lightest:         lighten($gray-base, 96%) !default;
 
 $text-color:            #414141;
 
-$brand-primary:         #d32e12;
-$brand-secondary:       #49647A;
-$brand-terciary:        #DDCFC1;
+// $brand-primary:         #d32e12;
+// $brand-primary:         #268CB2;
+$brand-primary:         $gray-dark;
+// $brand-secondary:       #49647A;
+$brand-secondary:       $molletRed;
+$brand-terciary:        rgb(238, 238, 238);
 
 $link-color:            $brand-primary;
 $link-hover-color:      $link-color;
@@ -24,7 +35,8 @@ $link-hover-decoration: underline;
 // Typography
 // -------------
 
-$font-family-sans-serif:  "Source Sans Pro", Helvetica, Arial, sans-serif;
+// $font-family-sans-serif:  "Source Sans Pro", Helvetica, Arial, sans-serif;
+$font-family-sans-serif:  Arial, sans-serif;
 $font-family-serif:       Georgia, "Times New Roman", Times, serif;
 $font-family-base:        $font-family-sans-serif;
 
@@ -48,8 +60,16 @@ $container-large-desktop:  (1050px + $grid-gutter-width);
 // Main Entity Logo
 // -------------
 
-$main-entity-logo-width:   81px;
-$main-entity-logo-height:  68px;
+// $main-entity-logo-width:   81px;
+// $main-entity-logo-height:  68px;
+
+// Option big logo 
+$main-entity-logo-width:   270px;
+$main-entity-logo-height:  120px;
+
+// Option small logo 
+// $main-entity-logo-width:   260px;
+// $main-entity-logo-height:  40px;
 
 
 // Navbar
@@ -60,18 +80,20 @@ $navbar-border-radius: 0;
 // Point at which the navbar becomes uncollapsed
 // $grid-float-breakpoint: 992px;  // $screen-md
 
-$dvmi-menu-length: 5;  // Number of items in main menu
+$dvmi-menu-length: 3;  // Number of items in main menu
 
 // Navbar background color
 $navbar-default-bg:       $brand-primary;
 $navbar-default-bg-hover: mix( $navbar-default-bg, white, 75% );
 
 // Navbar options text color
-$dvmi-navbar-color: mix( $brand-primary, white, 10% );
+// $dvmi-navbar-color: mix( $brand-primary, white, 10% );
+$dvmi-navbar-color: $brand-primary;
 
-$navbar-default-link-active-color:    $brand-primary;
-$navbar-default-link-active-bg:       $brand-terciary;
-
+// $navbar-default-link-active-color:    $brand-primary;
+// $navbar-default-link-active-bg:       $brand-terciary;
+$navbar-default-link-active-color:    $gray-base;
+$navbar-default-link-active-bg:       trasnparent;
 
 // Footer
 // --------------
@@ -83,7 +105,9 @@ $footer-bg: $brand-primary;
 // Page Header
 // --------------
 
-$page-header-bg:            mix( $brand-secondary, white, 8% );
+// $page-header-bg:            mix( $brand-secondary, white, 8% );
+// $page-header-bg:            mix( $brand-secondary, white, 80% );
+$page-header-bg:            $gray-lighter;
 $page-header-border-color:  mix( $brand-secondary, white, 70% );
 
 
@@ -101,16 +125,16 @@ $btn-primary-color:              #fff;
 $btn-primary-bg:                 $brand-primary;
 $btn-primary-border:             $brand-primary;
 
-$btn-border-radius-base:         0;
-$btn-border-radius-large:        0;
-$btn-border-radius-small:        0;
+$btn-border-radius-base:         2px;
+$btn-border-radius-large:        2px;
+$btn-border-radius-small:        2px;
 
 
 // Border Radius
 // --------------
 
-$border-radius-base:  0;
-$panel-border-radius: 0;
+$border-radius-base:  2px;
+$panel-border-radius: 2px;
 
 
 // Breadcrumbs
