@@ -21,50 +21,51 @@ body {
   // width: 200px;
   height: 100px;
 }
-// // Clean default nav primary color
-// .navbar.navbar-default.hide-when-embedded {
-//   background-color: transparent;
-//   li {
-//     border-color: transparent;
-//   }
-// }
-// #navbar > ul > li a {
-//   border-color: transparent;
-// }
-// .navbar-default .navbar-nav>li>a {
-//   // color: black;
-//   font-weight: 600;
-// }
 
-// // Each nav color
-// #navbar > ul > li.page-budgets {
-//   a {
-//     background: $molletGlobal;
-//     border-left: 7px solid #99CB3B;
-//   }
-//   a:hover {
-//     background: $gray;
-//   }
-// }
-// #navbar > ul > li.page-policies {
-//   a {
-//     background: $molletPolicies;
-//     border-left: 7px solid #FEE05D;
+// Clean default nav primary color
+.navbar.navbar-default.hide-when-embedded {
+  background-color: $gray;
+  li {
+    border-color: transparent;
+  }
+}
+#navbar > ul > li a {
+  border-color: transparent;
+}
+.navbar-default .navbar-nav>li>a {
+  // color: black;
+  font-weight: 600;
+}
 
-//   }
-//   a:hover {
-//     background: $gray;
-//   }
-// }
-// #navbar > ul > li.page-glossary {
-//   a {
-//     background: $molletGlossary;
-//     border-left: 7px solid #33B9EC;
-//   }
-//   a:hover {
-//     background: $gray;
-//   }
-// }
+// Each nav color
+#navbar > ul > li.page-budgets {
+  a {
+    background: $molletGlobal;
+    border-left: 7px solid #99CB3B;
+  }
+  a:hover {
+    background: $gray;
+  }
+}
+#navbar > ul > li.page-policies {
+  a {
+    background: $molletPolicies;
+    border-left: 7px solid #FEE05D;
+
+  }
+  a:hover {
+    background: $gray;
+  }
+}
+#navbar > ul > li.page-glossary {
+  a {
+    background: $molletGlossary;
+    border-left: 7px solid #33B9EC;
+  }
+  a:hover {
+    background: $gray;
+  }
+}
 
 
 /* ---------------------------------- FORM ---------------------------------- */
