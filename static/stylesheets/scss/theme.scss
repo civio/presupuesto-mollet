@@ -6,7 +6,7 @@ $molletGlossary: $molletBlue;
 
 // Body decoration
 body {
-  background: #fff url(.../.../assets/favicon.png) repeat-x scroll 0 0;
+  // background: #fff url(../assets/bg-body.jpg) repeat-x scroll 0 0;
 }
 
 /* --------------------------------- HEADER --------------------------------- */
@@ -16,58 +16,63 @@ body {
   // a { color: $molletRed: }
 }
 
-// Clean default nav primary color
-.navbar.navbar-default.hide-when-embedded {
-  background-color: transparent;
-  li {
-    border-color: transparent;
-  }
+.main-entity-logo a {
+  background-size: contain;
+  // width: 200px;
+  height: 100px;
 }
-#navbar > ul > li a {
-  border-color: transparent;
-}
-.navbar-default .navbar-nav>li>a {
-  // color: black;
-  font-weight: 600;
-}
+// // Clean default nav primary color
+// .navbar.navbar-default.hide-when-embedded {
+//   background-color: transparent;
+//   li {
+//     border-color: transparent;
+//   }
+// }
+// #navbar > ul > li a {
+//   border-color: transparent;
+// }
+// .navbar-default .navbar-nav>li>a {
+//   // color: black;
+//   font-weight: 600;
+// }
 
-// Each nav color
-#navbar > ul > li.page-budgets {
-  a {
-    background: $molletGlobal;
-    border-left: 7px solid #99CB3B;
-  }
-  a:hover {
-    background: $gray;
-  }
-}
-#navbar > ul > li.page-policies {
-  a {
-    background: $molletPolicies;
-    border-left: 7px solid #FEE05D;
+// // Each nav color
+// #navbar > ul > li.page-budgets {
+//   a {
+//     background: $molletGlobal;
+//     border-left: 7px solid #99CB3B;
+//   }
+//   a:hover {
+//     background: $gray;
+//   }
+// }
+// #navbar > ul > li.page-policies {
+//   a {
+//     background: $molletPolicies;
+//     border-left: 7px solid #FEE05D;
 
-  }
-  a:hover {
-    background: $gray;
-  }
-}
-#navbar > ul > li.page-glossary {
-  a {
-    background: $molletGlossary;
-    border-left: 7px solid #33B9EC;
-  }
-  a:hover {
-    background: $gray;
-  }
-}
+//   }
+//   a:hover {
+//     background: $gray;
+//   }
+// }
+// #navbar > ul > li.page-glossary {
+//   a {
+//     background: $molletGlossary;
+//     border-left: 7px solid #33B9EC;
+//   }
+//   a:hover {
+//     background: $gray;
+//   }
+// }
 
 
 /* ---------------------------------- FORM ---------------------------------- */
 
-.btn-primary {
-  background-color: $molletRed;
-  border-color: $molletRed;
-}
+// .btn-primary {
+//   background-color: $molletRed;
+//   border-color: $molletRed;
+// }
   
 /* --------------------------------- CONTENT -------------------------------- */
 
@@ -109,3 +114,60 @@ body {
 // .home-content .options .option .option-global .icon {
 //   color: $molletGreen;
 // }
+
+.main-footer .container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-direction: row;
+
+  font-size: 1.2rem;
+  // width: 1080px;
+  // margin-right: auto;
+  // margin-left: auto;
+}
+@media (max-width: 770px) {
+  .main-footer .container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.main-footer .credit-aragon {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0;
+}
+.main-footer .footer-menu li {
+  margin-bottom: 5px;
+}
+
+/* ------------------------------ VISIÓN GLOBAL ----------------------------- */
+
+.budget-intro .budget-step {
+  border: none;
+}
+.budget-intro .budget-step h3 span {
+  font-size: 2.5em;
+}
+.page-title {
+  font-size: 2em;
+  margin: 45px 0;
+}
+
+.budget-data .panel {
+  border: none;
+}
+
+
+.budget-intro .budget-step.budget-step-1 h3 span {
+  background-image: url(../assets/icon-01.svg)!important;
+  opacity: 0.1;
+}
+.budget-intro .budget-step.budget-step-2 h3 span {
+  background-image: url(../assets/icon-02.svg)!important;
+  opacity: 0.1;
+}
+.budget-intro .budget-step.budget-step-3 h3 span {
+  background-image: url(../assets/icon-03.svg)!important;
+  opacity: 0.1;
+}
