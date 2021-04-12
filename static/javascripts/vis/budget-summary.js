@@ -2,7 +2,9 @@ function BudgetSummary(_selector) {
 
   var selector      = _selector,
       areaNames     = null,
-      colors        = ['#1f77b4', '#ff7f0e', '#2ca02c', '#d62728', '#9467bd', '#8c564b', '#e377c2', '#e7969c', '#bcbd22', '#17becf'],
+      // colors        = ['#518cc4', '#ffe680', '#71b222', '#ffcc00', '#619f73', '#8c564b', '#e377c2', '#e7969c', '#bcbd22', '#b8bf11'],
+      colors            = ['#9c686d', '#ffcc00', '#619f73', '#b8bf11', '#518cc4', '#9e4d35', '#d03f14', '#555555', '#619f73', '#71b222'],
+      // colors        = ['red', 'green', 'blue', '#d62728', '#9467bd', '#8c564b', '#e377c2', '#e7969c', '#bcbd22', '#17becf'],
       colorScale,
       data          = [],
       view          = null,

@@ -4,7 +4,8 @@ function BudgetTreemap(_selector, _stats, _budgetStatuses) {
       stats               = _stats,
       budgetStatuses      = (_budgetStatuses) ? _budgetStatuses : {};
 
-  var colors              = ['#1f77b4', '#ff7f0e', '#2ca02c', '#d62728', '#9467bd', '#8c564b', '#e377c2', '#e7969c', '#bcbd22', '#17becf'],
+  // var colors              = ['#1f77b4', '#ff7f0e', '#2ca02c', '#d62728', '#9467bd', '#8c564b', '#e377c2', '#e7969c', '#bcbd22', '#17becf'],
+  var colors            = ['#9c686d', '#ffcc00', '#619f73', '#b8bf11', '#518cc4', '#9e4d35', '#d03f14', '#555555', '#619f73', '#71b222'],
       labelsMinSize       = 30,   // Minimum node size in px (width or height) to add a label
       labelsFontSizeMin   = 11,   // Nodes label minimum size in px
       labelsFontSizeMax   = 74,   // Nodes label maximum size in px

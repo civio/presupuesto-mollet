@@ -26,13 +26,12 @@ $gray-lightest:         lighten($gray-base, 96%) !default;
 
 $text-color:            #414141;
 
-// $brand-primary:         #d32e12;
-// $brand-primary:         #268CB2;
-// $brand-primary:         $gray-dark;
-// $brand-secondary:       #49647A;
-$brand-primary:         $molletRed;
-$brand-secondary:       $molletBlueVariation;
-// $brand-secondary:       $gray-light;
+///// MULTICOLOR VERSION
+$brand-primary:         $gray-dark;
+
+///// RED VERSION
+// $brand-primary:         $molletRedVariation;
+$brand-secondary:       $gray-light;
 $brand-terciary:        $gray-lightest;
 
 $link-color:            $brand-primary;
@@ -53,7 +52,7 @@ $font-weight-400:         400;
 $font-weight-600:         600; 
 $font-weight-700:         700; 
 
-$headings-font-weight:    $font-weight-600;
+$headings-font-weight:    $font-weight-400;
 
 
 // Container sizes
@@ -67,9 +66,6 @@ $container-large-desktop:  (1050px + $grid-gutter-width);
 
 // Main Entity Logo
 // -------------
-
-// $main-entity-logo-width:   81px;
-// $main-entity-logo-height:  68px;
 
 // Option1 big logo 
 $main-entity-logo-width:   270px;
@@ -91,18 +87,22 @@ $navbar-border-radius: 0;
 $dvmi-menu-length: 6;  // Number of items in main menu
 
 // Navbar background color
-$navbar-default-bg:       $brand-primary;
+$navbar-default-bg: $gray;
 $navbar-default-bg-hover: mix( $navbar-default-bg, white, 75% );
 
 // Navbar options text color
-$dvmi-navbar-color: mix( $brand-primary, white, 10% );
-// $dvmi-navbar-color: $brand-primary;
-// $dvmi-navbar-color: $gray-darker;
 
-$navbar-default-link-active-color:    $brand-primary;
-$navbar-default-link-active-bg:       $brand-terciary;
+///// MULTICOLOR VERSION
+// $dvmi-navbar-color: white;
+// $dvmi-navbar-color: mix( $brand-primary, white, 10% );
+$dvmi-navbar-color: $gray-dark;
+
+///// RED VERSION
+// $navbar-default-link-active-color:    $brand-primary;
+// $navbar-default-link-active-bg:       $brand-terciary;
 // $navbar-default-link-active-color:    $gray-base;
-// $navbar-default-link-active-bg:       trasnparent;
+$navbar-default-link-active-bg:      $gray-lightest !important;
+$navbar-default-link-active-color:   $gray-base;
 
 // Footer
 // --------------

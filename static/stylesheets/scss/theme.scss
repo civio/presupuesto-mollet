@@ -1,13 +1,40 @@
 @import "theme-variables";
 
-$molletGlobal: $molletGreen;
-$molletPolicies: $molletYellow;
-$molletGlossary: $molletBlue;
+// $molletGlobal: $molletGreen;
+// $molletPolicies: $molletYellow;
+// $molletGlossary: $molletBlue;
+
+$molletColorVariations01: #ffe680;
+$molletColorVariations02: #ffcc00;
+$molletColorVariations03: #b8bf11;
+$molletColorVariations04: #71b222;
+$molletColorVariations05: #619f73;
+$molletColorVariations06: #518cc4;
+
+$molletColorVariations07: #9c686d;
+$molletColorVariations08: #e64415; // d03f14
+$molletColorVariations09: #9e4d35;
+$molletColorVariations10: #555555;
+
+$molletColorVariations01Border: mix( $molletColorVariations01, black, 90% );
+$molletColorVariations02Border: mix( $molletColorVariations02, black, 90% );
+$molletColorVariations03Border: mix( $molletColorVariations03, black, 90% );
+$molletColorVariations04Border: mix( $molletColorVariations04, black, 90% );
+$molletColorVariations05Border: mix( $molletColorVariations05, black, 90% );
+$molletColorVariations06Border: mix( $molletColorVariations06, black, 90% );
+
+$molletColorVariations01Background: mix( $molletColorVariations01Border, black, 80% );
+$molletColorVariations02Background: mix( $molletColorVariations02Border, black, 80% );
+$molletColorVariations03Background: mix( $molletColorVariations03Border, black, 80% );
+$molletColorVariations04Background: mix( $molletColorVariations04Border, black, 80% );
+$molletColorVariations05Background: mix( $molletColorVariations05Border, black, 80% );
+$molletColorVariations06Background: mix( $molletColorVariations06Border, black, 80% );
+
 
 // Body decoration
-body {
-  // background: #fff url(../assets/bg-body.jpg) repeat-x scroll 0 0;
-}
+// body {
+//   background: #fff url(../assets/bg-body.jpg) repeat-x scroll 0 0;
+// }
 
 /* --------------------------------- HEADER --------------------------------- */
 
@@ -24,49 +51,98 @@ body {
 
 // Clean default nav primary color
 .navbar.navbar-default.hide-when-embedded {
-  background-color: $gray;
+  // background-color: $gray;
   li {
     border-color: transparent;
   }
 }
 #navbar > ul > li a {
   border-color: transparent;
+  // min-height: 60px;
+
+  // padding-top: 20px;
+  // padding-bottom: 0px;
 }
 .navbar-default .navbar-nav>li>a {
   // color: black;
   font-weight: 600;
 }
 
+///// MULTICOLOR VERSION
+
 // Each nav color
+// 01
 #navbar > ul > li.page-budgets {
   a {
-    background: $molletGlobal;
-    border-left: 7px solid #99CB3B;
+    background: $molletColorVariations01;
+    border-left: 7px solid $molletColorVariations01Border;
+
+
   }
   a:hover {
-    background: $gray;
+    background: $molletColorVariations01Background;
   }
 }
+
+// 02
 #navbar > ul > li.page-policies {
   a {
-    background: $molletPolicies;
-    border-left: 7px solid #FEE05D;
+    background: $molletColorVariations02;
+    border-left: 7px solid $molletColorVariations02Border;
 
   }
   a:hover {
-    background: $gray;
+    background: $molletColorVariations02Background;
   }
 }
+
+// 03
+#navbar > ul > li.page-payments {
+  a {
+    background: $molletColorVariations03;
+    border-left: 7px solid $molletColorVariations03Border;
+  }
+  a:hover {
+    background: $molletColorVariations03Background;
+  }
+}
+
+// 04
+#navbar > ul > li.page-tax-receipt {
+  a {
+    background: $molletColorVariations04;
+    border-left: 7px solid $molletColorVariations04Border;
+  }
+  a:hover {
+    background: $molletColorVariations04Background;
+  }
+}
+
+// 05
+#navbar > ul > li.page-investments {
+  a {
+    background: $molletColorVariations05;
+    border-left: 7px solid $molletColorVariations05Border;
+
+    // Exception if 2-lines
+    // padding-top: 10px;
+    // padding-bottom: 10px;
+  }
+  a:hover {
+    background: $molletColorVariations05Background;
+  }
+}
+
+// 06
 #navbar > ul > li.page-glossary {
   a {
-    background: $molletGlossary;
-    border-left: 7px solid #33B9EC;
+    background: $molletColorVariations06;
+    border-left: 7px solid $molletColorVariations06Border;
   }
   a:hover {
-    background: $gray;
+    background: $molletColorVariations06Background;
   }
 }
-
 
 /* ---------------------------------- FORM ---------------------------------- */
 
@@ -83,29 +159,30 @@ body {
   font-size: 1.9em;
 }
 
+///// MULTICOLOR VERSION
 // Each div option
 .home-content .options .option .option-global {
   .icon {
-   color: $molletGlobal;
+   color: $molletColorVariations01;
   }
   .btn-primary {
-    background-color: $molletGlobal;
-    border-color: $molletGlobal;
+    background-color: $molletColorVariations01;
+    border-color: $molletColorVariations01;
   }
   &:hover {
-    border-color: $molletGlobal!important;
+    border-color: $molletColorVariations01!important;
   }
 }
 .home-content .options .option .option-policies {
   .icon {
-   color: $molletPolicies;
+   color: $molletColorVariations02;
   }
   .btn-primary {
-    background-color: $molletPolicies;
-    border-color: $molletPolicies;
+    background-color: $molletColorVariations02;
+    border-color: $molletColorVariations02;
   }
   &:hover {
-    border-color: $molletPolicies!important;
+    border-color: $molletColorVariations02!important;
   }
 }
 
@@ -116,30 +193,43 @@ body {
 //   color: $molletGreen;
 // }
 
-.main-footer .container {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  flex-direction: row;
+// .main-footer .container {
+//   display: flex;
+//   align-items: flex-end;
+//   justify-content: space-between;
+//   flex-direction: row;
 
-  font-size: 1.2rem;
-  // width: 1080px;
-  // margin-right: auto;
-  // margin-left: auto;
-}
-@media (max-width: 770px) {
-  .main-footer .container {
-    flex-direction: column;
-    align-items: center;
-  }
-}
-.main-footer .credit-aragon {
-  display: flex;
-  flex-direction: column;
-  margin-bottom: 0;
-}
-.main-footer .footer-menu li {
-  margin-bottom: 5px;
+//   font-size: 1.2rem;
+//   // width: 1080px;
+//   // margin-right: auto;
+//   // margin-left: auto;
+// }
+// @media (max-width: 770px) {
+//   .main-footer .container {
+//     flex-direction: column;
+//     align-items: center;
+//   }
+// }
+// .main-footer .credit-aragon {
+//   display: flex;
+//   flex-direction: column;
+//   margin-bottom: 0;
+// }
+// .main-footer .footer-menu li {
+//   margin-bottom: 5px;
+// }
+
+// .main-footer {
+//   .container::before, .container::after  {
+//     content: none;
+//   }
+// }
+// .credit-aragon div:first-child {
+//   margin-bottom: 0.8rem;
+// }
+
+.main-footer > div:nth-child(2) {
+  margin-top: -15px;
 }
 
 /* ------------------------------ VISIÓN GLOBAL ----------------------------- */
@@ -159,16 +249,14 @@ body {
   border: none;
 }
 
+// Recorrido impuestos icons
 
 .budget-intro .budget-step.budget-step-1 h3 span {
-  background-image: url(../assets/icon-01.svg)!important;
-  opacity: 0.1;
+  background-image: url(../assets/icon-01-light.svg)!important;
 }
 .budget-intro .budget-step.budget-step-2 h3 span {
-  background-image: url(../assets/icon-02.svg)!important;
-  opacity: 0.1;
+  background-image: url(../assets/icon-02-light.svg)!important;
 }
 .budget-intro .budget-step.budget-step-3 h3 span {
-  background-image: url(../assets/icon-03.svg)!important;
-  opacity: 0.1;
+  background-image: url(../assets/icon-03-light.svg)!important;
 }
