@@ -229,7 +229,8 @@ OVERVIEW_EXPENSE_NODES = ['16', '13', '92', '15', '33', '23', '17', '32', '93']
 # TREEMAP_GLOBAL_MAX_VALUE = False
 
 # Allow overriding of default treemap color scheme
-# COLOR_SCALE = ['#1f77b4', '#ff7f0e', '#2ca02c', '#d62728', '#9467bd', '#8c564b', '#e377c2', '#e7969c', '#bcbd22', '#17becf']
+# COLOR_SCALE = ['#9c686d', '#ffcc00', '#619f73', '#b8bf11', '#518cc4', '#9e4d35', '#d03f14', '#555555', '#619f73', '#71b222']
+COLOR_SCALE = ['#9c686d', '#ffcc00', '#619f73', '#b8bf11', '#518cc4', '#9e4d35', '#d03f14', '#555555', '#619f73', '#71b222']
 
 # How many levels to show in the global institutional treemap? Default: 1.
 # INSTITUTIONAL_MAX_LEVELS = 2

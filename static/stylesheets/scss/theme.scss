@@ -156,6 +156,10 @@ $molletColorVariations06Background: mix( $molletColorVariations06Border, black, 
 }
 
 ///// MULTICOLOR VERSION
+.home-content .options .option .btn.btn-primary {
+  color: $gray;
+}
+
 // Each div option
 .home-content .options .option .option-global {
   .icon {
@@ -189,6 +193,7 @@ $molletColorVariations06Background: mix( $molletColorVariations06Border, black, 
 //   color: $molletGreen;
 // }
 
+///// New version
 // .main-footer .container {
 //   display: flex;
 //   align-items: flex-end;
