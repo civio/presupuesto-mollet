@@ -27,6 +27,7 @@ class MolletBudgetLoader(SimpleBudgetLoader):
 
             # Institutional code (all income go to the root node, and all expenses come from the root node too)
             ic_code = '0'+line[1]
+            ic_code = '000' # XXX: Disable for now
 
             # Description
             description = line[4].strip()
