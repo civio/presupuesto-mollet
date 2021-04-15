@@ -1,3 +1,37 @@
 #Institución,Sección,Nombre
 0,,,Ayuntamiento de Mollet del Vallès
 0,0,0,Ayuntamiento de Mollet del Vallès
+0,A,0,Alcaldía
+0,A,1,Secretaría
+0,A,2,Tesorería
+0,A,3,Intervención
+0,B,1,Asesoría jurídica y compliance
+0,B,2,Contratación y compras
+0,B,3,Secretaría técnica entes instrumentales
+0,B,4,Organismo especial
+0,D,0,Economía y servicios generales
+0,D,1,Programación económica y presupuesto
+0,D,2,"Organización, personas e innovación en la administración"
+0,D,3,Ciudad inteligente
+0,D,5,Programas estratégicos
+0,D,6,"Seguridad ciudadana, convivencia y protección civil"
+0,E,0,"Territorio, planificación y obras"
+0,E,1,Territorio
+0,E,2,Planificación territorial
+0,E,3,Inspección de territorio
+0,F,0,Justicia ambiental y paisaje urbano
+0,F,1,Justicia ambiental y paisaje urbano
+0,G,0,Servicios de personal
+0,G,1,Educación
+0,G,2,Deportes
+0,G,3,Cultura y artes escénicas
+0,G,4,Acción cívica
+0,H,0,Derechos sociales
+0,H,1,Derechos sociales
+0,H,2,Vivienda
+0,H,3,Salud pública y respeto animal
+0,I,0,Desarrollo económico y promoción de la ciudad
+0,I,1,Desarrollo económico
+0,I,2,Gobierno abierto
+0,J,0,Modernización y calidad de servicios
+0,J,1,Modernización y calidad de servicios

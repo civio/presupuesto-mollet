@@ -6,9 +6,6 @@ import re
 class MolletBudgetLoader(SimpleBudgetLoader):
 
     def parse_item(self, filename, line):
-        # Institutional code (all income go to the root node, and all expenses come from the root node too)
-        ic_code = '000'
-
         # Type of data
         is_expense = (filename.find('gastos.csv')!=-1)
         is_actual = (filename.find('/ejecucion_')!=-1)
@@ -27,6 +24,9 @@ class MolletBudgetLoader(SimpleBudgetLoader):
             full_ec_code = line[3]
             ec_code = full_ec_code[:3]
             item_number = full_ec_code[-2:]
+
+            # Institutional code (all income go to the root node, and all expenses come from the root node too)
+            ic_code = '0'+line[1]
 
             # Description
             description = line[4].strip()
@@ -66,7 +66,7 @@ class MolletBudgetLoader(SimpleBudgetLoader):
                 'is_expense': False,
                 'is_actual': is_actual,
                 'ec_code': ec_code,
-                'ic_code': ic_code,
+                'ic_code': '000',   # Income is not broken down
                 'item_number': item_number,
                 'description': description,
                 'amount': amount
