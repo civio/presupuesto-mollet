@@ -40,32 +40,46 @@
 1,3,2,0,Seguridad ciudadana
 1,3,3,0,Unidad de tráfico y movilidad segura
 1,3,3,1,Educación vial
+1,3,3,2,Ordenación del tráfico
+1,3,4,1,Movilidad
 1,3,4,2,Plan de movilidad
+1,3,4,3,Plan local bicicletas
 1,3,5,0,Protección civil
 1,5,0,0,Servicios generales territoriales
 1,5,0,1,Servicios generales de obras
 1,5,0,2,Inspección servicios territoriales
+1,5,0,3,Participación ciudadana
 1,5,1,1,Gestión urbanística
 1,5,1,5,Servicios generales planificación territorial estratégica
 1,5,2,0,Vivienda
+1,5,2,3,Oficina local de vivienda
 1,5,3,0,Vías públicas y movilidad
+1,5,3,1,Acceso a nucleos de población
 1,5,3,3,Brigada de obras y mantenimiento
 1,5,5,0,Mantenimiento del espacio público
+1,6,0,0,Alcantarillado
 1,6,1,0,Abastecimiento de aguas
 1,6,1,2,Mantenimiento del ciclo del agua
 1,6,2,1,Recogida de residuos
+1,6,2,3,Tratamiento de residuos
 1,6,3,0,Limpieza viaria
 1,6,5,0,Alumbrado público
 1,6,5,1,Proyecto 50-50
 1,7,0,0,Servicios generales de justicia ambiental y paisaje urbano
 1,7,1,0,Parques y jardines
 1,7,2,0,Calidad ambiental y medio ambiente
+1,7,2,2,Fundació d'Estudis de Medi Ambient
 1,7,2,3,Calidad urbana
 1,7,2,4,Gestión energética y sostenibilidad
 1,7,2,5,Promoción ambiental
 1,7,2,6,Programa de eficiencia energética
+1,7,9,0,Pobreza energética
 2,3,1,0,Acción social
 2,3,1,1,Solidaridad
+2,3,1,2,Cooperación
+2,3,1,3,Nueva ciudadanía
+2,3,1,4,Derechos civiles
+2,3,1,5,Hermanamientos
 2,3,1,6,Promoción de la mujer e igualdad de género
 2,3,1,7,Acción vecinal
 2,3,1,8,Dinamización de personas mayores
@@ -77,6 +91,8 @@
 2,4,1,6,Consejo Económico y Social
 3,1,1,0,Servicios generales de sanidad
 3,1,1,1,"Servicios generales de desinfección, desinsectación y desratización"
+3,1,1,2,Recogida de animales domésticos
+3,1,1,3,Control de excrementos caninos
 3,1,3,0,Respeto y bienestar animal
 3,2,0,0,Servicios generales educación
 3,2,0,1,Instituto Municipal de Educación
@@ -84,6 +100,7 @@
 3,2,3,1,Instituto Municipal de Discapacitados
 3,2,7,1,Promoción juvenil
 3,2,7,2,Promoción cívica
+3,2,7,3,Equipamientos cívicos
 3,2,7,4,Presupuestos participativos
 3,3,0,0,Servicios generales servicios personales
 3,3,2,1,Bibliotecas
@@ -101,6 +118,7 @@
 3,4,0,0,Servicios generales deportes
 3,4,1,0,Promoción deportiva
 3,4,1,1,Actividades deportivas
+3,4,1,2,Ciudad Europea del deporte
 3,4,2,0,Instalaciones deportivas
 4,2,2,0,Promoción industrial
 4,3,1,1,Actividades feriales
@@ -118,6 +136,7 @@
 4,9,1,3,Mollet Comunicación S.L.
 4,9,1,4,Comunicación y prensa
 4,9,2,0,Plataforma electrónica servicios empresariales
+4,9,2,1,Administración electrónica
 4,9,3,0,Servicios generales de consumo
 9,1,2,0,Órganos de gobierno
 9,1,2,1,Alcaldía

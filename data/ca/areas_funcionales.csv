@@ -40,32 +40,46 @@
 1,3,2,0,Seguretat ciutadana
 1,3,3,0,Unitat de trànsit i mobilitat segura
 1,3,3,1,Educació viària
+1,3,3,2,Ordenació del tràfic
+1,3,4,1,Movilitat
 1,3,4,2,Pla de mobilitat
+1,3,4,3,Pla local bicicleta
 1,3,5,0,Protecció civil
 1,5,0,0,Serveis generals territorials
 1,5,0,1,Serveis generals d'obres
 1,5,0,2,Inspecció serveis territorials
+1,5,0,3,Participació ciutadana
 1,5,1,1,Gestió urbanística
 1,5,1,5,Serveis generals planificació territorial estratègica
 1,5,2,0,Habitatge
+1,5,2,3,Oficina local d'habitatge
 1,5,3,0,Vies públiques i mobilitat
+1,5,3,1,Accés a nuclis de població
 1,5,3,3,Brigada d'obres i manteniments
 1,5,5,0,Manteniment de l'espai públic
+1,6,0,0,Clavegueram
 1,6,1,0,Proveïment d'aigües
 1,6,1,2,Manteniment del clicle de l'aigua
 1,6,2,1,Recollida de residus
+1,6,2,3,Tractament de residus
 1,6,3,0,Neteja viària
 1,6,5,0,Enllumenat públic
 1,6,5,1,Projecte 50-50
 1,7,0,0,Serveis generals de justícia ambiental i paisatge urbà
 1,7,1,0,Parcs i jardins
 1,7,2,0,Qualitat ambiental i medi ambient
+1,7,2,2,Fundació d'Estudis de Medi Ambient
 1,7,2,3,Qualitat urbana
 1,7,2,4,Gestió energètica i sostenibilitat
 1,7,2,5,Promoció ambiental
 1,7,2,6,Programa d'eficiència energètica
+1,7,9,0,Pobresa energètica
 2,3,1,0,Acció social
 2,3,1,1,Solidaritat
+2,3,1,2,Cooperació
+2,3,1,3,Nova ciutadania
+2,3,1,4,Drets civils
+2,3,1,5,Agermanaments
 2,3,1,6,Promoció de la dona i igualtat de gènere
 2,3,1,7,Acció veïnal
 2,3,1,8,Dinamització gent gran
@@ -77,6 +91,8 @@
 2,4,1,6,Consell Economic i Social
 3,1,1,0,Serveis generals de sanitat
 3,1,1,1,"Serveis generals de desinfecció, desinsectació i desratització"
+3,1,1,2,Recollida animals domèstics
+3,1,1,3,Control excrements canins
 3,1,3,0,Respecte i benestar animal
 3,2,0,0,Serveis generals educació
 3,2,0,1,Institut Municipal d'Educació
@@ -84,6 +100,7 @@
 3,2,3,1,Institut Municipal de Discapacitats
 3,2,7,1,Promoció juvenil
 3,2,7,2,Promoció cívica
+3,2,7,3,Equipaments cívics
 3,2,7,4,Pressupostos participatius
 3,3,0,0,Serveis generals serveis personals
 3,3,2,1,Biblioteques
@@ -101,6 +118,7 @@
 3,4,0,0,Serveis generals esports
 3,4,1,0,Promoció esportiva
 3,4,1,1,Activitats esportives
+3,4,1,2,Ciudat Europea de l'Esport
 3,4,2,0,Instal·lacions esportives
 4,2,2,0,Promoció industrial
 4,3,1,1,Activitats firals
@@ -118,6 +136,7 @@
 4,9,1,3,Mollet Comunicació S.L.
 4,9,1,4,Comunicació i premsa
 4,9,2,0,Plataforma electrònica serveis empresarials
+4,9,2,1,Administració electrònica
 4,9,3,0,Serveis generals de consum
 9,1,2,0,Òrgans de govern
 9,1,2,1,Alcadia
