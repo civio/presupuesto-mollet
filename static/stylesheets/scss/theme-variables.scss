@@ -2,20 +2,6 @@
 // Colors
 // -------------
 
-// Custom (to be used)
-$molletGreen: #71b222;
-$molletYellow: #ffcc00;
-$molletBlue: #518cc4;
-// $molletRed: #e64415;
-// $molletRed: #e14a1e;
-
-$molletHiglight: #268CB2;
-
-$molletBlueVariation: #415f7d;
-$molletRedVariation: #d03f14;
-$molletRed: $molletRedVariation;
-
-
 $gray-base:             #000 !default;
 $gray-darker:           lighten($gray-base, 13.5%) !default; // #222
 $gray-dark:             lighten($gray-base, 20%) !default;   // #333
@@ -26,11 +12,10 @@ $gray-lightest:         lighten($gray-base, 96%) !default;
 
 $text-color:            #414141;
 
-///// MULTICOLOR VERSION
-$brand-primary:         $gray-dark;
+$molletRed: #d03f14; // Mollet red logo
+$molletBlue: #415f7d;
 
-///// RED VERSION
-// $brand-primary:         $molletRedVariation;
+$brand-primary:         $molletRed; 
 $brand-secondary:       $gray-light;
 $brand-terciary:        $gray-lightest;
 
@@ -42,8 +27,7 @@ $link-hover-decoration: underline;
 // Typography
 // -------------
 
-// $font-family-sans-serif:  "Source Sans Pro", Helvetica, Arial, sans-serif;
-$font-family-sans-serif:  Helvetica, Arial, sans-serif;
+$font-family-sans-serif:  "Source Sans Pro", Helvetica, Arial, sans-serif;
 $font-family-serif:       Georgia, "Times New Roman", Times, serif;
 $font-family-base:        $font-family-sans-serif;
 
@@ -52,7 +36,7 @@ $font-weight-400:         400;
 $font-weight-600:         600; 
 $font-weight-700:         700; 
 
-$headings-font-weight:    $font-weight-400;
+$headings-font-weight:    $font-weight-600;
 
 
 // Container sizes
@@ -67,14 +51,13 @@ $container-large-desktop:  (1050px + $grid-gutter-width);
 // Main Entity Logo
 // -------------
 
-// Option1 big logo 
-$main-entity-logo-width:   270px;
-$main-entity-logo-height:  120px;
+// Option1 big red logo 
+$main-entity-logo-width:   225px;
+$main-entity-logo-height:  100px;
 
-// Option2 small logo 
+// Option2 small black logo 
 // $main-entity-logo-width:   260px;
 // $main-entity-logo-height:  40px;
-
 
 // Navbar
 // -------------
@@ -87,37 +70,27 @@ $navbar-border-radius: 0;
 $dvmi-menu-length: 6;  // Number of items in main menu
 
 // Navbar background color
-$navbar-default-bg: $gray;
+$navbar-default-bg:       $brand-primary;
 $navbar-default-bg-hover: mix( $navbar-default-bg, white, 75% );
 
 // Navbar options text color
+$dvmi-navbar-color: mix( $brand-primary, white, 10% );
 
-///// MULTICOLOR VERSION
-// $dvmi-navbar-color: white;
-// $dvmi-navbar-color: mix( $brand-primary, white, 10% );
-$dvmi-navbar-color: $gray-dark;
+$navbar-default-link-active-color:    $brand-primary;
+$navbar-default-link-active-bg:       $brand-terciary;
 
-///// RED VERSION
-// $navbar-default-link-active-color:    $brand-primary;
-// $navbar-default-link-active-bg:       $brand-terciary;
-$navbar-default-link-active-bg:      $gray-lightest !important;
-$navbar-default-link-active-color:   $gray-base;
 
 // Footer
 // --------------
 
 $footer-color: white;
-// $footer-bg: $brand-primary;
-$footer-bg: $gray;
-
+$footer-bg: $brand-primary;
 
 
 // Page Header
 // --------------
 
-// $page-header-bg:            mix( $brand-secondary, white, 8% );
-// $page-header-bg:            mix( $brand-secondary, white, 80% );
-$page-header-bg:            $gray-lighter;
+$page-header-bg:            mix( $brand-secondary, white, 8% );
 $page-header-border-color:  mix( $brand-secondary, white, 70% );
 
 
@@ -224,7 +197,6 @@ $data-sources-color: $brand-terciary;
 // Sankey Viz
 // --------------
 
-// $sankey-income-color:   $brand-primary;
+$sankey-income-color:   $brand-primary;
 // $sankey-expense-color:  complement($sankey-income-color);
-$sankey-income-color:   $molletGreen;
 $sankey-expense-color:  $molletBlue;

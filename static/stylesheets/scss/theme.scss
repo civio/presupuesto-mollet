@@ -1,257 +1,25 @@
 @import "theme-variables";
 
-$molletColorVariations01: #ffe680;
-$molletColorVariations02: #ffcc00;
-$molletColorVariations03: #b8bf11;
-$molletColorVariations04: #71b222;
-$molletColorVariations05: #619f73;
-$molletColorVariations06: #518cc4;
-
-$molletColorVariations07: #9c686d;
-$molletColorVariations08: #e64415; // d03f14
-$molletColorVariations09: #9e4d35;
-$molletColorVariations10: #555555;
-
-$molletColorVariations01Border: mix( $molletColorVariations01, black, 90% );
-$molletColorVariations02Border: mix( $molletColorVariations02, black, 90% );
-$molletColorVariations03Border: mix( $molletColorVariations03, black, 90% );
-$molletColorVariations04Border: mix( $molletColorVariations04, black, 90% );
-$molletColorVariations05Border: mix( $molletColorVariations05, black, 90% );
-$molletColorVariations06Border: mix( $molletColorVariations06, black, 90% );
-
-$molletColorVariations01Background: mix( $molletColorVariations01Border, black, 80% );
-$molletColorVariations02Background: mix( $molletColorVariations02Border, black, 80% );
-$molletColorVariations03Background: mix( $molletColorVariations03Border, black, 80% );
-$molletColorVariations04Background: mix( $molletColorVariations04Border, black, 80% );
-$molletColorVariations05Background: mix( $molletColorVariations05Border, black, 80% );
-$molletColorVariations06Background: mix( $molletColorVariations06Border, black, 80% );
-
-
-// Body decoration
-// body {
-//   background: #fff url(../assets/bg-body.jpg) repeat-x scroll 0 0;
-// }
-
 /* --------------------------------- HEADER --------------------------------- */
 
 .navbar-brand {
   top: 66%;
-  // a { color: $molletRed: }
-}
-
-.main-entity-logo a {
-  background-size: contain;
-  // width: 200px;
-  height: 100px;
-}
-
-// Clean default nav primary color
-.navbar.navbar-default.hide-when-embedded {
-  // background-color: $gray;
-  li {
-    border-color: transparent;
-  }
-}
-#navbar > ul > li a {
-  border-color: transparent;
-  // min-height: 60px;
-
-  // padding-top: 20px;
-  // padding-bottom: 0px;
-}
-.navbar-default .navbar-nav>li>a {
-  // color: black;
-  font-weight: 600;
-}
-
-///// MULTICOLOR VERSION
-
-// Each nav color
-// 01
-#navbar > ul > li.page-budgets {
-  a {
-    background: $molletColorVariations01;
-    border-left: 7px solid $molletColorVariations01Border;
-
-
-  }
-  a:hover {
-    background: $molletColorVariations01Background;
-  }
-}
-
-// 02
-#navbar > ul > li.page-policies {
-  a {
-    background: $molletColorVariations02;
-    border-left: 7px solid $molletColorVariations02Border;
-
-  }
-  a:hover {
-    background: $molletColorVariations02Background;
-  }
-}
-
-// 03
-#navbar > ul > li.page-payments {
-  a {
-    background: $molletColorVariations03;
-    border-left: 7px solid $molletColorVariations03Border;
-  }
-  a:hover {
-    background: $molletColorVariations03Background;
-  }
-}
-
-// 04
-#navbar > ul > li.page-tax-receipt {
-  a {
-    background: $molletColorVariations04;
-    border-left: 7px solid $molletColorVariations04Border;
-  }
-  a:hover {
-    background: $molletColorVariations04Background;
-  }
-}
-
-// 05
-#navbar > ul > li.page-investments {
-  a {
-    background: $molletColorVariations05;
-    border-left: 7px solid $molletColorVariations05Border;
-
-    // Exception if 2-lines
-    // padding-top: 10px;
-    // padding-bottom: 10px;
-  }
-  a:hover {
-    background: $molletColorVariations05Background;
-  }
-}
-
-// 06
-#navbar > ul > li.page-glossary {
-  a {
-    background: $molletColorVariations06;
-    border-left: 7px solid $molletColorVariations06Border;
-  }
-  a:hover {
-    background: $molletColorVariations06Background;
-  }
-}
-
-/* ---------------------------------- FORM ---------------------------------- */
-
-// .btn-primary {
-//   background-color: $molletRed;
-//   border-color: $molletRed;
-// }
-  
-/* --------------------------------- CONTENT -------------------------------- */
-
-
-// Home intro text a bit smaller
-.home-content .home-intro h2 {
-  font-size: 1.9em;
-}
-
-///// MULTICOLOR VERSION
-.home-content .options .option .btn.btn-primary {
-  color: $gray;
-}
-
-// Each div option
-.home-content .options .option .option-global {
-  .icon {
-   color: $molletColorVariations01;
-  }
-  .btn-primary {
-    background-color: $molletColorVariations01;
-    border-color: $molletColorVariations01;
-  }
-  &:hover {
-    border-color: $molletColorVariations01!important;
-  }
-}
-.home-content .options .option .option-policies {
-  .icon {
-   color: $molletColorVariations02;
-  }
-  .btn-primary {
-    background-color: $molletColorVariations02;
-    border-color: $molletColorVariations02;
-  }
-  &:hover {
-    border-color: $molletColorVariations02!important;
-  }
-}
-
-/* --------------------------------- FOOTER --------------------------------- */
-
-
-// .home-content .options .option .option-global .icon {
-//   color: $molletGreen;
-// }
-
-///// New version
-// .main-footer .container {
-//   display: flex;
-//   align-items: flex-end;
-//   justify-content: space-between;
-//   flex-direction: row;
-
-//   font-size: 1.2rem;
-//   // width: 1080px;
-//   // margin-right: auto;
-//   // margin-left: auto;
-// }
-// @media (max-width: 770px) {
-//   .main-footer .container {
-//     flex-direction: column;
-//     align-items: center;
-//   }
-// }
-// .main-footer .credit-aragon {
-//   display: flex;
-//   flex-direction: column;
-//   margin-bottom: 0;
-// }
-// .main-footer .footer-menu li {
-//   margin-bottom: 5px;
-// }
-
-// .main-footer {
-//   .container::before, .container::after  {
-//     content: none;
-//   }
-// }
-// .credit-aragon div:first-child {
-//   margin-bottom: 0.8rem;
-// }
-
-.main-footer > div:nth-child(2) {
-  margin-top: -15px;
 }
 
 /* ------------------------------ VISIÓN GLOBAL ----------------------------- */
 
-.budget-intro .budget-step {
-  border: none;
-}
 .budget-intro .budget-step h3 span {
   font-size: 2.5em;
 }
-.page-title {
-  font-size: 2em;
-  margin: 45px 0;
-}
 
+.budget-intro .budget-step {
+  border: none;
+}
 .budget-data .panel {
   border: none;
 }
 
 // Recorrido impuestos icons
-
 .budget-intro .budget-step.budget-step-1 h3 span {
   background-image: url(../assets/icon-01-light.svg)!important;
 }
@@ -260,4 +28,10 @@ $molletColorVariations06Background: mix( $molletColorVariations06Border, black, 
 }
 .budget-intro .budget-step.budget-step-3 h3 span {
   background-image: url(../assets/icon-03-light.svg)!important;
+}
+
+
+.page-title {
+  font-size: 2em;
+  margin: 45px 0;
 }
