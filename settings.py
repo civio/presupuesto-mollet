@@ -180,7 +180,8 @@ OVERVIEW_INCOME_NODES = [
                           {
                             'nodes': [['30', '302']],
                             'label.ca': 'Servei de recollida d\'escombraries',
-                            'label.es': 'Servicio de recogida de basuras'
+                            'label.es': 'Servicio de recogida de basuras',
+                            'link_id': '30'
                           },
                           {
                             'nodes': ['55', '31', '32', '33', '34', '38', '39'],
