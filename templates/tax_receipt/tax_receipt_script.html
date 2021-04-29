@@ -1,0 +1,112 @@
+<script>
+  $(function(){
+
+    var breakdown = {{ breakdown.to_json( labels=descriptions['functional'] )|safe }},
+        getBreakdownValue = getBreakdownValueFunction('expense', '{{ latest_budget.name()|safe }}'),
+        gridData = breakdownToTable(breakdown),
+        myGrid;
+
+
+    // Set house tax values & callback
+    var parseValue = function(elemSelector) {
+      var value = parseFloat($(elemSelector).val().replace(/\./g, '').replace(/,/, '.')).toFixed(0);
+      if (isNaN(value)) {
+        $(elemSelector).val('')
+        value = 0;
+      }
+      return value;
+    }
+
+    var bonusRateForHouse = function (value, bonus) {
+      switch(bonus) {
+        case '1':
+          return 0.5;
+          break;
+        case '2':
+          return 0.5;
+          break;
+        case '3':
+          return 0.5;
+          break;
+        case '4':
+          return 0.25;
+          break;
+        case '5':
+          return 0.5;
+          break;
+        default:
+          return 0;
+      }
+    }
+
+    TaxReceipt.taxes.houseExtra          = { selector: 'extra-house' };
+    TaxReceipt.taxes.houseExtra.callback = function(selector, values) {
+      var value = parseValue('#select-'+selector);
+      var tax = value * 0.00552;
+      return tax >= 10 ? tax : 0;
+    }
+
+    TaxReceipt.taxes.house.callback      = function(selector, values) {
+      var value = parseValue('#select-'+selector);
+      var bonus = $('#select-'+selector+'-bonus').val()
+
+      var bonus_rate = bonusRateForHouse(value, bonus)
+
+      var tax = value * 0.00788 * (1-bonus_rate);
+      return tax >= 10 ? tax : 0;
+    }
+
+    // Set vehicles tax values & callback
+    TaxReceipt.taxes.vehicle.values        = [0, 8.84, 15.14, 30.30, 60.58, 121.16, 19.69, 68.16, 143.88, 179.22, 224.00];
+    TaxReceipt.taxes.vehicle.callback      = function(selector, values) {
+      var value = values[$('#select-'+selector).val()];
+      var bonus = [0, 1, 0.75, 0.50, 1, 1, 1][$('#select-'+selector+'-bonus').val()];
+      return value * (1-bonus);
+    }
+
+    // Set parking tax values
+    TaxReceipt.taxes.parking.values = [0, 85.30, 71.88, 61.75, 52.91, 119.42, 100.64, 85.21, 74.08];
+
+    // Set garbage tax values
+    TaxReceipt.taxes.garbage.values = [174.14, 17.41, 3.32];
+
+    // Remove extra vehicle tax
+    delete TaxReceipt.taxes.vehicleExtra;
+
+    // Override redrawGrid method
+    TaxReceipt.redrawGrid = function() {
+      if ( myGrid !== undefined ) {
+        myGrid.destroy();
+      }
+
+      myGrid = createBudgetGrid('#myGrid', gridData, [
+        { data: 'label', title: '{{ _("Política") }}', render: getPolicyLinkFormatter() },
+        {
+          data:   getBreakdownValue,
+          title:  '{{ _("Gasto") }}',
+          render: TaxReceipt.calculatePersonalTax,
+          year:   breakdown.years['{{ latest_budget.name()|safe }}']
+        }
+      ]);
+    };
+
+    // Initialize tax receipt
+    TaxReceipt.setup( breakdown, getBreakdownValue );
+
+    // Currency mask for house value inputs
+    var houseElemSelectors = ['#select-house', '#select-extra-house']
+    for (var i = 0; i < houseElemSelectors.length; i++) {
+      (function(elemSelector) {
+        $(elemSelector).change(function() {
+          $(elemSelector).val(parseValue(elemSelector).replace(/(\d)(?=(?:\d{3})+\b)/g, '$1.'));
+        });
+        $(elemSelector).on('keypress', function(event) {
+          var keycode = event.which;
+          if (keycode == 13)
+            $(elemSelector+'-bonus').trigger('focus');
+        });
+      })(houseElemSelectors[i]);
+    }
+
+  });
+</script>

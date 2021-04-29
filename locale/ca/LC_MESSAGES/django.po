@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-03-11 17:16+0100\n"
-"PO-Revision-Date: 2021-04-04 21:09+0200\n"
+"PO-Revision-Date: 2021-04-29 02:16+0200\n"
 "Last-Translator: David Cabo <david@civio.es>\n"
 "Language-Team: \n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 2.4.2\n"
+"X-Generator: Poedit 2.4.3\n"
 
 #: templates/base.html:4 templates/shared/social_sharing.html:5
 msgid "Presupuestos del Gobierno de Aragón"
@@ -58,3 +58,123 @@ msgstr "D’on vénen els ingressos? En què i per a què és la despesa de l’
 #: templates/welcome/index.html:42
 msgid "Para que tengas una idea general de los ingresos y gastos del Gobierno de Aragón"
 msgstr "Perquè et facis una idea general dels ingressos i les despeses de l'Ajuntament de Mollet del Vallès"
+
+#
+# Tax calculator
+#
+msgid "VIVIENDA HABITUAL"
+msgstr "HABITATGE HABITUAL"
+
+msgid "VIVIENDA ADICIONAL"
+msgstr "HABITATGE ADDICIONAL"
+
+msgid "Introduce el valor catastral"
+msgstr "Introdueix el valor cadastral"
+
+msgid "Bonificación IBI"
+msgstr "Bonificació IBI"
+
+msgid "Bonificación"
+msgstr "Bonificació"
+
+msgid "Ninguna"
+msgstr "Cap"
+
+msgid "Vivienda de protección oficial (5 primeros años)"
+msgstr "Habitatge de protecció oficial (5 primers anys)"
+
+msgid "Instalaciones de energía solar para autoconsumo (5 primeros años)"
+msgstr "Instal·lacions d'energia solar fotovoltaica per autoconsum (5 primers anys)"
+
+msgid "Familia numerosa general. Ingresos brutos totales inferiores a 55.360,21€ (7 veces IPREM)"
+msgstr "Família nombrosa general. Ingressos bruts unitat familiar inferiors a 55.360,21€ (7 vegades IPREM)"
+
+msgid "Familia numerosa general. Ingresos brutos totales inferiores a 118.629€ (15 veces IPREM)"
+msgstr "Família nombrosa general. Ingressos bruts unitat familiar inferiors a 118.629€ (15 vegades IPREM)"
+
+msgid "Unidad familiar con 4 o más hijos, ingresos brutos inferiores a 9.975€ por miembro"
+msgstr "Unitat familiar amb 4 o més fills, ingressos bruts inferiors a 9.975€ per membre"
+
+msgid "Ciclomotores o motocicletas hasta 125 cc"
+msgstr "Ciclomotors o motocicletes fins 125 cc"
+
+msgid "Motocicletas de más de 125 cc hasta 250 cc"
+msgstr "Motocicletes de més de 125 cc fins a 250 cc"
+
+msgid "Motocicletas de más de 250 cc hasta 500 cc"
+msgstr "Motocicletes de més de 250 cc fins a 500 cc"
+
+msgid "Motocicletas de más de 500 cc hasta 1000 cc"
+msgstr "Motocicletes de més de 500 cc fins a 1000 cc"
+
+msgid "Motocicletas de más de 1000 cc"
+msgstr "Motocicletes de més de 1000 cc"
+
+msgid "Coche muy pequeño (menos de 8 caballos fiscales)"
+msgstr "Cotxe molt petit (menys de 8 cavalls fiscals)"
+
+msgid "Coche pequeño (entre 8 y 11,99 caballos fiscales)"
+msgstr "Cotxe petit (entre 8 i 11,99 cavalls fiscals)"
+
+msgid "Coche mediano (entre 12 y 15,99 caballos fiscales)"
+msgstr "Cotxe mitjà (entre 12 i 15,99 cavalls fiscals)"
+
+msgid "Coche grande (entre 16 y 19,99 caballos fiscales)"
+msgstr "Cotxe gran (entre 16 i 19,99 cavalls fiscals)"
+
+msgid "Coche muy grande (20 caballos fiscales o más)"
+msgstr "Cotxe molt gran (20 cavalls fiscals o més)"
+
+msgid "Vehículo a nombre de discapacitados para su uso exclusivo (grado igual o superior al 33%)"
+msgstr "Vehicle a nom de discapacitats per al seu ús exclusiu (grau igual o superior a 33%)"
+
+msgid "Vehículo histórico (art. 1 RD 1247/1995)"
+msgstr "Vehicle històric (art. 1 RD 1247/1995)"
+
+msgid "Vehículo clasificado por la DGT como \"Cero emisiones\""
+msgstr "Vehicle classificat per la DGT com de \"Zero emissions\""
+
+msgid "Vehículo clasificado por la DGT como \"Eco\""
+msgstr "Vehicle classificat per la DGT com \"Eco\""
+
+msgid "Vehículo diseñado especialmente para persona con disfunción o incapacidad física"
+msgstr "Vehicle projectat especialment per a l'ús d'una persona amb disfunció o incapacitat física"
+
+msgid "Vehículo con cartilla de inspección agrícola (tractor, semiremolque...)"
+msgstr "Titular de tractors, remolcs i maquinària proveïts de la cartilla d'inspecció agrícola"
+
+msgid "Sí, horario permanente hasta 3 metros (calle categoría A)"
+msgstr "Sí, horari permanent fins a 3 metres (categoria carrer A)"
+
+msgid "Sí, horario permanente hasta 3 metros (calle categoría B)"
+msgstr "Sí, horari permanent fins a 3 metres (categoria carrer B)"
+
+msgid "Sí, horario permanente hasta 3 metros (calle categoría C)"
+msgstr "Sí, horari permanent fins a 3 metres (categoria carrer C)"
+
+msgid "Sí, horario permanente hasta 3 metros (calle categoría D)"
+msgstr "Sí, horari permanent fins a 3 metres (categoria carrer D)"
+
+msgid "Sí, horario permanente de 4 metros (calle categoría A)"
+msgstr "Sí, horari permanent de 4 metres (categoria carrer A)"
+
+msgid "Sí, horario permanente de 4 metros (calle categoría B)"
+msgstr "Sí, horari permanent de 4 metres (categoria carrer B)"
+
+msgid "Sí, horario permanente de 4 metros (calle categoría C)"
+msgstr "Sí, horari permanent de 4 metres (categoria carrer C)"
+
+msgid "Sí, horario permanente de 4 metros (calle categoría D)"
+msgstr "Sí, horari permanent de 4 metres (categoria carrer D)"
+
+msgid "Domicilio particular, tarifa normal"
+msgstr "Domicili particular, tarifa normal"
+
+msgid "Domicilio particular, ingresos anuales inferiores a 15.935,46€ (2 veces IRSC)"
+msgstr "Domicili particular, ingressos anuals inferiors a 15.935,46€ (2 vegades IRSC)"
+
+msgid "Domicilio particular, ingresos anuales inferiores a 11.951,59€ (1,5 veces IRSC)"
+msgstr "Domicili particular, ingressos anuals inferiors a 11.951,59€ (1,5 vegades IRSC)"
+
+msgid "Impuesto a vehículos motorizados"
+msgstr "Impost vehicles tracció mecànica"

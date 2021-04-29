@@ -1,0 +1,104 @@
+<form class="form-user-incomings" action="#" method="get">
+
+  <div class="row">
+    <p>{{ _('VIVIENDA HABITUAL') }}</p>
+    <div class="form-group">
+      <label for="select-house">{{ _('Introduce el valor catastral') }}</label>
+      <div class="input-group">
+        <input id="select-house" type="text" class="form-control">
+        <div class="input-group-addon">€</div>
+      </div>
+    </div>
+    <div class="select-info">{{ _('IBI') }}: <span id="select-house-tax"></span></div>
+    <div class="form-group" style="clear: both">
+      <label for="select-house-bonus">{{ _('Bonificación IBI') }}</label>
+      <select id="select-house-bonus" class="form-control">
+        <option value="0" type="text" selected="selected">{{ _('Ninguna') }}</option>
+        <option value="1" type="text">{{ _('Vivienda de protección oficial (5 primeros años)') }}</option>
+        <option value="2" type="text">{{ _('Instalaciones de energía solar para autoconsumo (5 primeros años)') }}</option>
+        <option value="3" type="text">{{ _('Familia numerosa general. Ingresos brutos totales inferiores a 55.360,21€ (7 veces IPREM)') }}</option>
+        <option value="4" type="text">{{ _('Familia numerosa general. Ingresos brutos totales inferiores a 118.629€ (15 veces IPREM)') }}</option>
+        <option value="5" type="text">{{ _('Unidad familiar con 4 o más hijos, ingresos brutos inferiores a 9.975€ por miembro') }}</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="row">
+    <p>{{ _('VIVIENDA ADICIONAL') }}</p>
+    <div class="form-group">
+      <label for="select-extra-house">{{ _('Introduce el valor catastral') }}</label>
+      <div class="input-group">
+        <input id="select-extra-house" type="text" class="form-control">
+        <div class="input-group-addon">€</div>
+      </div>
+    </div>
+    <div class="select-info">{{ _('IBI') }}: <span id="select-extra-house-tax"></span></div>
+  </div>
+
+  <div class="row">
+    <div class="form-group">
+      <label for="select-vehicle">{{ _('Vehículo') }}</label>
+      <select id="select-vehicle" class="form-control">
+        <option value="0" type="text" selected="selected">{{ _('Ninguno') }}</option>
+        <option value="1" type="text">{{ _('Ciclomotores o motocicletas hasta 125 cc') }}</option>
+        <option value="2" type="text">{{ _('Motocicletas de más de 125 cc hasta 250 cc') }}</option>
+        <option value="3" type="text">{{ _('Motocicletas de más de 250 cc hasta 500 cc') }}</option>
+        <option value="4" type="text">{{ _('Motocicletas de más de 500 cc hasta 1000 cc') }}</option>
+        <option value="5" type="text">{{ _('Motocicletas de más de 1000 cc') }}</option>
+        <option value="6" type="text">{{ _('Coche muy pequeño (menos de 8 caballos fiscales)') }}</option>
+        <option value="7" type="text">{{ _('Coche pequeño (entre 8 y 11,99 caballos fiscales)') }}</option>
+        <option value="8" type="text">{{ _('Coche mediano (entre 12 y 15,99 caballos fiscales)') }}</option>
+        <option value="9" type="text">{{ _('Coche grande (entre 16 y 19,99 caballos fiscales)') }}</option>
+        <option value="10" type="text">{{ _('Coche muy grande (20 caballos fiscales o más)') }}</option>
+      </select>
+    </div>
+    <div class="select-info">{{ _('Impuesto a vehículos motorizados') }}: <span id="select-vehicle-tax"></span></div>
+    <div class="form-group" style="clear: both">
+      <label for="select-vehicle-bonus">{{ _('Bonificación') }}</label>
+      <select id="select-vehicle-bonus" class="form-control">
+        <option value="0" type="text" selected="selected">{{ _('Ninguna') }}</option>
+        <option value="1" type="text">{{ _('Vehículo histórico (art. 1 RD 1247/1995)') }}</option>
+        <option value="2" type="text">{{ _('Vehículo clasificado por la DGT como "Cero emisiones"') }}</option>
+        <option value="3" type="text">{{ _('Vehículo clasificado por la DGT como "Eco"') }}</option>
+        <option value="4" type="text">{{ _('Vehículo a nombre de discapacitados para su uso exclusivo (grado igual o superior al 33%)') }}</option>
+        <option value="5" type="text">{{ _('Vehículo diseñado especialmente para persona con disfunción o incapacidad física') }}</option>
+        <option value="6" type="text">{{ _('Vehículo con cartilla de inspección agrícola (tractor, semiremolque...)') }}</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="form-group">
+      <label for="select-parking">{{ _('¿Tienes un vado?') }}</label>
+      <select id="select-parking" class="form-control">
+        <option value="0" type="text" selected="selected">{{ _('No') }}</option>
+        <option value="1" type="text">{{ _('Sí, horario permanente hasta 3 metros (calle categoría A)') }}</option>
+        <option value="2" type="text">{{ _('Sí, horario permanente hasta 3 metros (calle categoría B)') }}</option>
+        <option value="3" type="text">{{ _('Sí, horario permanente hasta 3 metros (calle categoría C)') }}</option>
+        <option value="4" type="text">{{ _('Sí, horario permanente hasta 3 metros (calle categoría D)') }}</option>
+        <option value="5" type="text">{{ _('Sí, horario permanente de 4 metros (calle categoría A)') }}</option>
+        <option value="6" type="text">{{ _('Sí, horario permanente de 4 metros (calle categoría B)') }}</option>
+        <option value="7" type="text">{{ _('Sí, horario permanente de 4 metros (calle categoría C)') }}</option>
+        <option value="8" type="text">{{ _('Sí, horario permanente de 4 metros (calle categoría D)') }}</option>
+      </select>
+    </div>
+    <div class="select-info">{{ _('Tasa') }}: <span id="select-parking-tax"></span></div>
+  </div>
+
+  <div class="row">
+    <div class="form-group">
+      <label for="select-garbage">{{ _('Tasa de basuras') }}</label>
+      <select id="select-garbage" class="form-control">
+        <option value="0" type="text" selected="selected">{{ _('Domicilio particular, tarifa normal') }}</option>
+        <option value="1" type="text">{{ _('Domicilio particular, ingresos anuales inferiores a 15.935,46€ (2 veces IRSC)') }}</option>
+        <option value="2" type="text">{{ _('Domicilio particular, ingresos anuales inferiores a 11.951,59€ (1,5 veces IRSC)') }}</option>
+      </select>
+    </div>
+    <div class="select-info">{{ _('Tasa') }}: <span id="select-garbage-tax"></span></div>
+  </div>
+
+</form>
+
+<div id="tax-amount">
+  <p>{{ _('Contribuyes con un total de <strong id="tax-amount-paid"></strong> a los presupuestos del Gobierno de Aragón')|safe }}.</p>
+</div>
