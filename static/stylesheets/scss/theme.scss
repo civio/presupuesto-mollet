@@ -30,8 +30,60 @@
   background-image: url(../assets/icon-03-light.svg)!important;
 }
 
-
+// PATGE HEADERS
 .page-title {
-  font-size: 2em;
+  font-size: 2.2em;
   margin: 45px 0;
+  color: $brand-primary;
+}
+
+/* ----------------------------- GUIDED VISITED ----------------------------- */
+
+
+// Guided Visit
+.guidedvisit-content{
+  padding-bottom: 2*$grid-gutter-width;
+
+  .lead{
+    font-size: 1.25em;
+    font-style: normal;
+  }
+
+  h3{
+    margin: $grid-gutter-width 0 2*$grid-gutter-width/3;
+  }
+
+  p{
+    font-size: 1.125em;
+    margin-bottom: $grid-gutter-width/2;
+  }
+
+  a{
+    color: $brand-primary;
+  }
+
+  .img-responsive {
+    margin: 30px 0 30px;
+  }
+}
+
+.guidedvisit-menu{
+  padding: 0;
+  border-top: 1px solid mix( $brand-primary, white, 30% );
+
+  li{
+    list-style: none;
+    padding: 8px 0;
+    font-size: 1.125em;
+    border-bottom: 1px solid mix( $brand-primary, white, 30% );
+
+    a{
+      color: $text-color;
+
+      &:hover{
+        color: $brand-primary;
+        text-decoration: none;
+      }
+    }
+  }
 }

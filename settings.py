@@ -1,6 +1,6 @@
 # -*- coding: UTF-8 -*-
-# from django.conf.urls import patterns, url
-# from django.conf.urls.i18n import i18n_patterns
+from django.conf.urls import patterns, url
+from django.conf.urls.i18n import i18n_patterns
 
 MAIN_ENTITY_LEVEL = 'municipio'
 
@@ -125,9 +125,10 @@ COOKIES_URL = 'https://www.molletvalles.cat/politica-de-cookies/'
 # We can define additional URLs applicable only to the theme. These will get added
 # to the project URL patterns list.
 # Must be needed to uncomment 3rd line in order to import i18n_patterns
-# EXTRA_URLS = i18n_patterns('presupuesto-base.views',
-#     url(r'^visita-guiada$', 'guidedvisit', name="guidedvisit"),
-# )
+EXTRA_URLS = (
+    url(r'^visita-guiada$', 'guidedvisit', name="guidedvisit"),
+)
+
 
 
 # Welcome Settings
