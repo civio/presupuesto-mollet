@@ -36,7 +36,7 @@ $font-weight-400:         400;
 $font-weight-600:         600; 
 $font-weight-700:         700; 
 
-$headings-font-weight:    $font-weight-600;
+$headings-font-weight:    $font-weight-700;
 
 
 // Container sizes
@@ -90,7 +90,7 @@ $footer-bg: $brand-primary;
 // Page Header
 // --------------
 
-$page-header-bg:            mix( $brand-secondary, white, 8% );
+$page-header-bg:            mix( $brand-secondary, white, 3% );
 $page-header-border-color:  mix( $brand-secondary, white, 70% );
 
 

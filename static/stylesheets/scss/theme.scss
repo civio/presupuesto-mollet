@@ -41,6 +41,9 @@
 
 
 // Guided Visit
+.guidedvisit {
+  background: $brand-terciary;
+}
 .guidedvisit-content{
   padding-bottom: 2*$grid-gutter-width;
 
@@ -50,7 +53,10 @@
   }
 
   h3{
-    margin: $grid-gutter-width 0 2*$grid-gutter-width/3;
+    // margin: $grid-gutter-width 0 2*$grid-gutter-width/3;
+    margin: 0;
+    margin-bottom: 2rem;
+    // margin-top: 1rem;
   }
 
   p{
@@ -86,4 +92,57 @@
       }
     }
   }
+}
+
+// New guided visit layout (cards)
+// .visit-container {
+//   display: flex;
+//   flex-direction: row;
+//   flex-wrap: wrap;
+
+//   background-color: white;
+//   border-radius: 5px;
+//   padding: 4rem;
+
+//   margin-bottom: 8rem;
+
+//   // Example of line around
+//   border-top: 3px solid;
+//   -o-border-image: linear-gradient(to right, #743ad5 0%, #d53a9d 100%);
+//   border-image: linear-gradient(to right, #743ad5 0%, #d53a9d 100%);
+//   border-image-slice: 1;
+//   border-width: 3px;
+// }
+
+.visit-container {
+  background-color: white;
+  border-radius: 5px;
+  padding: 4rem;
+
+  margin-bottom: 8rem;
+} 
+
+p.container-subtitle {
+  color: $brand-primary;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.guidedvisit .icon-block {
+  font-size: 2rem;
+  // color: $brand-primary;
+  margin-bottom: 2rem;
+
+  padding-left: 4rem;
+}
+
+.guidedvisit .icon-block::before {
+  font-size: 3rem;
+  color: $brand-primary;
+  margin-right: 1rem;
+}
+
+// TODO: find a better way of doing this
+.guidedvisit .icon-block.glossary::before {
+  content: "\54";
 }
