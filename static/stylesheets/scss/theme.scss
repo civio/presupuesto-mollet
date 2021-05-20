@@ -42,7 +42,8 @@
 
 // Guided Visit
 .guidedvisit {
-  background: $brand-terciary;
+  // background: $brand-terciary;
+  background: darken( $brand-terciary, 3% );
 }
 .guidedvisit-content{
   padding-bottom: 2*$grid-gutter-width;
@@ -53,15 +54,17 @@
   }
 
   h3{
-    // margin: $grid-gutter-width 0 2*$grid-gutter-width/3;
     margin: 0;
     margin-bottom: 2rem;
-    // margin-top: 1rem;
   }
 
   p{
     font-size: 1.125em;
-    margin-bottom: $grid-gutter-width/2;
+    margin-bottom: 0;
+  }
+  
+  .lead {
+    padding-bottom: 4rem;
   }
 
   a{
@@ -70,6 +73,18 @@
 
   .img-responsive {
     margin: 30px 0 30px;
+  }
+
+  br {
+    content: '';
+    display: block;
+    margin: 20px 0;
+  }
+
+  p.container-subtitle {
+    color: $brand-primary;
+    font-size: 1.28rem;
+    margin-bottom: 0.5rem;
   }
 }
 
@@ -94,45 +109,133 @@
   }
 }
 
-// New guided visit layout (cards)
-// .visit-container {
-//   display: flex;
-//   flex-direction: row;
-//   flex-wrap: wrap;
+/* ------------------------------ TIMELINE  ----------------------------- */
 
-//   background-color: white;
-//   border-radius: 5px;
-//   padding: 4rem;
+// Timeline style settings:
+$borderRadiusTimeline: 30px;
+$colorTimeline: $brand-primary;
+$widthTimeline: 3px;
+$stepHeightTimeline: 10rem;
+$borderStyleTimeline: solid; // solid, dotted, dashed, double
 
-//   margin-bottom: 8rem;
+$cardsSeparationTimeline: 5rem;
 
-//   // Example of line around
-//   border-top: 3px solid;
-//   -o-border-image: linear-gradient(to right, #743ad5 0%, #d53a9d 100%);
-//   border-image: linear-gradient(to right, #743ad5 0%, #d53a9d 100%);
-//   border-image-slice: 1;
-//   border-width: 3px;
-// }
+// EVEN:
+.guidedvisit .guidevisit-block:nth-of-type(2n) {
+  .block-title .icon-block {
+    position: relative;
+    top: -$widthTimeline;
+    border-right: $widthTimeline $borderStyleTimeline $colorTimeline;
+    border-top: $widthTimeline $borderStyleTimeline $colorTimeline;
+    padding-right: 7rem;
+    padding-bottom: $stepHeightTimeline/2 - 1.2rem;
+    text-align: right;
+    border-radius: 0 $borderRadiusTimeline;
+  }
+  .block-title::before, .block-title::after {
+    content: '';
+    display: block;
+    border-radius: 0 $borderRadiusTimeline;
+  }
+  .block-title::before {
+    height: $stepHeightTimeline;
+    width: $borderRadiusTimeline;
+    border-left: $widthTimeline $borderStyleTimeline $colorTimeline;
+    border-bottom: $widthTimeline $borderStyleTimeline $colorTimeline;   
+  }
+  .block-title::after {
+    height: $widthTimeline;
+    border-right: $widthTimeline $borderStyleTimeline $colorTimeline;
+    margin-top: -$widthTimeline;
+  }
+  .block-title .icon-block,
+  .block-title .icon-block::before {
+    padding-top: $stepHeightTimeline/2 - 1.2rem;
+    margin-left: $borderRadiusTimeline;
+  }
+  .block-title .icon-block::before {
+    left: auto;
+    right: 0;
+    padding-right: 2rem;
+  }
+}
 
-.visit-container {
+// ODD
+.guidedvisit .guidevisit-block:nth-of-type(2n+1) {
+  // color: blue;
+
+  .block-title .icon-block {
+    position: relative;
+    top: -$widthTimeline;
+    border-left: $widthTimeline $borderStyleTimeline $colorTimeline;
+    border-top: $widthTimeline $borderStyleTimeline $colorTimeline;
+    padding-left: 7rem;
+    padding-bottom: $stepHeightTimeline/2 - 1.2rem;
+
+    text-align: left;
+
+    border-radius: $borderRadiusTimeline 0;
+  }
+  .block-title::before, .block-title::after {
+    content: '';
+    display: block;
+    border-radius: $borderRadiusTimeline 0;
+  }
+  // TODO:BETTER
+  .block-title::before {
+    height: $stepHeightTimeline;
+    margin-left: $borderRadiusTimeline; 
+    border-right: $widthTimeline $borderStyleTimeline $colorTimeline;
+    border-bottom: $widthTimeline $borderStyleTimeline $colorTimeline;
+  }
+  .block-title::after {
+    height: $widthTimeline;
+    border-left: $widthTimeline $borderStyleTimeline $colorTimeline;
+    margin-top: -$widthTimeline;
+  }
+  .block-title .icon-block,
+  .block-title .icon-block::before {
+    padding-top: $stepHeightTimeline/2 - 1.2rem;
+    margin-right: $borderRadiusTimeline;
+  }
+  .block-title .icon-block::before {
+    left: 0;
+    right: auto;
+    padding-left: 2rem;
+  }
+}
+
+
+// FIRST SPECIAL CASE
+.guidedvisit .guidevisit-block:nth-of-type(1) {
+  .block-title .icon-block {
+    border-radius: 0;
+    border-top: unset;
+  }
+
+  .block-title::before {
+    display: none;
+  }
+}
+ 
+.block-intro {
+  border-left: $widthTimeline $borderStyleTimeline $colorTimeline;
+}
+
+
+
+.visit-card {
   background-color: white;
   border-radius: 5px;
-  padding: 4rem;
+  padding: 3rem;
 
-  margin-bottom: 8rem;
+
 } 
-
-p.container-subtitle {
-  color: $brand-primary;
-  font-size: 1.3rem;
-  margin-bottom: 0.5rem;
-}
 
 .guidedvisit .icon-block {
   font-size: 2rem;
-  // color: $brand-primary;
-  margin-bottom: 2rem;
-
+  margin-bottom: 0;
+  padding-bottom: 2rem;
   padding-left: 4rem;
 }
 
@@ -145,4 +248,79 @@ p.container-subtitle {
 // TODO: find a better way of doing this
 .guidedvisit .icon-block.glossary::before {
   content: "\54";
+}
+
+.guidevisit-block.intro {
+  .block-title {
+    padding-left: 0;
+  }
+}
+
+.block-intro {
+  padding-top: 4rem;
+}
+
+// EVEN:
+.guidedvisit .guidevisit-block:nth-of-type(2n+1) {
+  .visit-container::after {
+    content: '';
+    height: $cardsSeparationTimeline;
+    border-left: 3px solid $brand-primary;
+    display: block;
+    margin-left: 7.5rem;
+  }
+  .visit-container:last-child::after {
+    display: none;
+  }
+}
+
+// ODD:
+.guidedvisit .guidevisit-block:nth-of-type(2n) {
+  .visit-container::after {
+    content: '';
+    height: $cardsSeparationTimeline;
+    border-right: 3px solid $brand-primary;
+    display: block;
+    margin-right: 7.5rem;
+  }
+  .visit-container:last-child::after {
+    display: none;
+  }
+}
+
+
+
+@media (max-width: 991px) {
+  // EVEN:
+  .guidedvisit .guidevisit-block:nth-of-type(2n+1) {
+    .visit-container::after {
+      margin-left: 0rem;
+    }
+  }
+  // ODD:
+  .guidedvisit .guidevisit-block:nth-of-type(2n) {
+    .visit-container::after {
+      margin-right: 0rem;
+    }
+  }
+}
+
+@media (min-width: 991px) {
+  .guidedvisit .guidevisit-block {
+    .visit-container .visit-card {
+      display: flex;
+      align-items: center;
+    }
+  }
+
+  // Flip right - left orientation to follow the timeline
+  .guidedvisit .guidevisit-block:nth-of-type(2n) {
+    .visit-container .visit-card {
+      flex-direction: row-reverse;
+      
+      p, h3 {
+        text-align: right;
+      }
+    }
+  }
 }
