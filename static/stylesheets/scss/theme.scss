@@ -42,7 +42,6 @@
 
 // Guided Visit
 .guidedvisit {
-  // background: $brand-terciary;
   background: darken( $brand-terciary, 3% );
 }
 .guidedvisit-content{
@@ -51,6 +50,7 @@
   .lead{
     font-size: 1.25em;
     font-style: normal;
+    padding-bottom: 4rem;
   }
 
   h3{
@@ -61,10 +61,6 @@
   p{
     font-size: 1.125em;
     margin-bottom: 0;
-  }
-  
-  .lead {
-    padding-bottom: 4rem;
   }
 
   a{
@@ -86,6 +82,25 @@
     font-size: 1.28rem;
     margin-bottom: 0.5rem;
   }
+
+  .visit-card {
+    background-color: white;
+    border-radius: 5px;
+    padding: 3rem;
+  } 
+  
+  .icon-block {
+    font-size: 2rem;
+    margin-bottom: 0;
+    padding-bottom: 2rem;
+    padding-left: 4rem;
+  }
+  
+  .icon-block::before {
+    font-size: 3rem;
+    color: $brand-primary;
+    margin-right: 1rem;
+  }  
 }
 
 .guidedvisit-menu{
@@ -158,12 +173,21 @@ $cardsSeparationTimeline: 5rem;
     right: 0;
     padding-right: 2rem;
   }
+  // Visit cards alignment
+  .visit-container::after {
+    content: '';
+    height: $cardsSeparationTimeline;
+    border-right: 3px solid $brand-primary;
+    display: block;
+    margin-right: 7.5rem;
+  }
+  .visit-container:last-child::after {
+    display: none;
+  }
 }
 
 // ODD
 .guidedvisit .guidevisit-block:nth-of-type(2n+1) {
-  // color: blue;
-
   .block-title .icon-block {
     position: relative;
     top: -$widthTimeline;
@@ -171,9 +195,7 @@ $cardsSeparationTimeline: 5rem;
     border-top: $widthTimeline $borderStyleTimeline $colorTimeline;
     padding-left: 7rem;
     padding-bottom: $stepHeightTimeline/2 - 1.2rem;
-
     text-align: left;
-
     border-radius: $borderRadiusTimeline 0;
   }
   .block-title::before, .block-title::after {
@@ -203,65 +225,7 @@ $cardsSeparationTimeline: 5rem;
     right: auto;
     padding-left: 2rem;
   }
-}
-
-
-// FIRST SPECIAL CASE
-.guidedvisit .guidevisit-block:nth-of-type(1) {
-  .block-title .icon-block {
-    border-radius: 0;
-    border-top: unset;
-  }
-
-  .block-title::before {
-    display: none;
-  }
-}
- 
-.block-intro {
-  border-left: $widthTimeline $borderStyleTimeline $colorTimeline;
-}
-
-
-
-.visit-card {
-  background-color: white;
-  border-radius: 5px;
-  padding: 3rem;
-
-
-} 
-
-.guidedvisit .icon-block {
-  font-size: 2rem;
-  margin-bottom: 0;
-  padding-bottom: 2rem;
-  padding-left: 4rem;
-}
-
-.guidedvisit .icon-block::before {
-  font-size: 3rem;
-  color: $brand-primary;
-  margin-right: 1rem;
-}
-
-// TODO: find a better way of doing this
-.guidedvisit .icon-block.glossary::before {
-  content: "\54";
-}
-
-.guidevisit-block.intro {
-  .block-title {
-    padding-left: 0;
-  }
-}
-
-.block-intro {
-  padding-top: 4rem;
-}
-
-// EVEN:
-.guidedvisit .guidevisit-block:nth-of-type(2n+1) {
+  // Visit cards alignment
   .visit-container::after {
     content: '';
     height: $cardsSeparationTimeline;
@@ -274,22 +238,28 @@ $cardsSeparationTimeline: 5rem;
   }
 }
 
-// ODD:
-.guidedvisit .guidevisit-block:nth-of-type(2n) {
-  .visit-container::after {
-    content: '';
-    height: $cardsSeparationTimeline;
-    border-right: 3px solid $brand-primary;
-    display: block;
-    margin-right: 7.5rem;
+
+// FIRST SPECIAL CASE
+.guidedvisit .guidevisit-block:nth-of-type(1) {
+  .block-title .icon-block {
+    border-radius: 0;
+    border-top: unset;
   }
-  .visit-container:last-child::after {
+  .block-title::before {
     display: none;
   }
 }
+.block-intro {
+  border-left: $widthTimeline $borderStyleTimeline $colorTimeline;
+  padding-top: 4rem;
+}
+.guidevisit-block.intro {
+  .block-title {
+    padding-left: 0;
+  }
+}
 
-
-
+// Media-queries
 @media (max-width: 991px) {
   // EVEN:
   .guidedvisit .guidevisit-block:nth-of-type(2n+1) {
@@ -323,4 +293,10 @@ $cardsSeparationTimeline: 5rem;
       }
     }
   }
+}
+
+
+// TODO: find a better way of doing this
+.guidedvisit .icon-block.glossary::before {
+  content: "\54";
 }
