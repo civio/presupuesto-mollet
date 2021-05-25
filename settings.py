@@ -32,6 +32,9 @@ SHOW_PAYMENTS = False
 # Show Tax Receipt section in menu & home options. Default: False.
 SHOW_TAX_RECEIPT = True
 
+# Show Guided Visit section in menu & home options. Default: False.
+SHOW_GUIDED_VISIT = True
+
 # Show Counties & Towns links in Policies section in menu & home options. Default: False.
 # SHOW_COUNTIES_AND_TOWNS = True
 
@@ -125,9 +128,9 @@ COOKIES_URL = 'https://www.molletvalles.cat/politica-de-cookies/'
 # We can define additional URLs applicable only to the theme. These will get added
 # to the project URL patterns list.
 # Must be needed to uncomment 3rd line in order to import i18n_patterns
-EXTRA_URLS = (
-    url(r'^visita-guiada$', 'guidedvisit', name="guidedvisit"),
-)
+# EXTRA_URLS = (
+#     url(r'^visita-guiada$', 'guidedvisit', name="guidedvisit"),
+# )
 
 
 
