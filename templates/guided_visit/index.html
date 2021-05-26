@@ -24,13 +24,13 @@
             <div>
               <div class="row">
                 <div class="col-md-8 col-md-offset-1" >
-                  <p class="lead">{{ _('El objetivo de la página de presupuestos del Ayuntamiento de Mollet del Vallès es que cualquier ciudadano sea capaz de encontrar, a unos pocos clics, de forma visual y sin tener que revisar páginas y páginas de tablas, cualquier línea de las cuentas de los últimos años.') }}</p>
+                  <p class="lead">{{ _('El objetivo de la página de presupuestos del Ayuntamiento de Mollet del Vallès es que cualquier ciudadano sea capaz de encontrar, a unos pocos clics, de forma visual y sin tener que revisar páginas y páginas de tablas, cualquier línea de las cuentas de los últimos años.') | safe }}</p>
                   <p class="lead">
-                    {{ _('Si es tu primera vez y no sabes por dónde empezar, te acompañamos en un primer paseo.') }}</p>
+                    {{ _('Si es tu primera vez y no sabes por dónde empezar, te acompañamos en un primer paseo.') | safe }}</p>
                 </div>
           
                 <div class="col-md-10 col-md-offset-1 block-title">
-                  <div data-icon="B" aria-hidden="true" class="icon-block">Visión global</div>
+                  <div data-icon="B" aria-hidden="true" class="icon-block">{{ _('Visión global') | safe }}</div>
                 </div>
               </div>
             </div>
@@ -40,10 +40,8 @@
               <div class="row visit-card">
                 <div class="col-md-5">
                   <p class="container-subtitle">{{ _('VISIÓN GLOBAL > INGRESOS Y GASTOS') | safe }}</p>
-                  <h3 id="no-solo-lo-presupuestado">{{ _('No solo lo presupuestado, también lo gastado') }}</h3>        
-                  <p>{{ _('Desde <a href="/es/" target="_blank">la portada</a> puedes acceder a la <a href="/es/resumen" target="_blank">visión global</a> de los presupuestos para tener una idea general sobre el recorrido de tus impuestos. 
-                  <br/>
-                   En la visualización de ingresos y gastos se muestra de forma gráfica no solo el reparto de los presupuestos, sino también el estado de su ejecución mensual. Es decir, puedes saber cuánto se ha gastado de cada partida hasta la fecha de actualización. Para ello, las franjas de color más oscuras representan cuánto se ha ingresado o gastado, por el momento, del total previsto en los presupuestos (franjas más claras rayadas).') | safe }}</p>
+                  <h3 id="no-solo-lo-presupuestado">{{ _('No solo lo presupuestado, también lo gastado') | safe }}</h3>        
+                  <p>{{ _('Desde <a href="/es/" target="_blank">la portada</a> puedes acceder a la <a href="/es/resumen" target="_blank">visión global</a> de los presupuestos para tener una idea general sobre el recorrido de tus impuestos. <br/>En la visualización de ingresos y gastos se muestra de forma gráfica no solo el reparto de los presupuestos, sino también el estado de su ejecución mensual. Es decir, puedes saber cuánto se ha gastado de cada partida hasta la fecha de actualización. Para ello, las franjas de color más oscuras representan cuánto se ha ingresado o gastado, por el momento, del total previsto en los presupuestos (franjas más claras rayadas).') | safe }}</p>
                 </div>
                 <div class="col-md-7">
                   <img src="/static/assets/guidedvisit-1-1.{{ LANGUAGE_CODE }}.gif" class="img-responsive" alt="" />
@@ -65,7 +63,7 @@
           <section class="guidevisit-block">
             <div class="row">
               <div class="col-md-10 col-md-offset-1 block-title">
-                <div data-icon="P" aria-hidden="true" class="icon-block">Políticas</div>
+                <div data-icon="P" aria-hidden="true" class="icon-block">{{ _('Políticas') | safe }}</div>
               </div>
             </div>
 
@@ -74,9 +72,8 @@
               <div class="row visit-card">
                 <div class="col-md-5">
                   <p class="container-subtitle">{{ _('POLÍTICAS > ¿EN QUÉ SE GASTA?') | safe }}</p>
-                  <h3 id="de-las-grandes-cifras-al-detalle">{{ _('De las grandes cifras al detalle') }}</h3>
-                  <p>{{ _('Desde <a href="/es/" target="_blank">la portada</a> o el menú superior también puedes acceder a la página de <a href="/es/politicas#view=functional&year=2021" target="_blank">políticas de gasto</a>, en la que, de un solo vistazo, puedes ver cómo se reparte el presupuesto y cuáles son los grandes bloques del Ayuntamiento de Mollet del Vallès. 
-                  <br/>Si te fijas en los colores, verás que están agrupados por tipos básicos en la barra superior y que, por ejemplo, el 35,6% del presupuesto de 2021 se destina a <i>Servicios públicos básicos</i>.') | safe }}</p>
+                  <h3 id="de-las-grandes-cifras-al-detalle">{{ _('De las grandes cifras al detalle') | safe }}</h3>
+                  <p>{{ _('Desde <a href="/es/" target="_blank">la portada</a> o el menú superior también puedes acceder a la página de <a href="/es/politicas#view=functional&year=2021" target="_blank">políticas de gasto</a>, en la que, de un solo vistazo, puedes ver cómo se reparte el presupuesto y cuáles son los grandes bloques del Ayuntamiento de Mollet del Vallès. <br/>Si te fijas en los colores, verás que están agrupados por tipos básicos en la barra superior y que, por ejemplo, el 35,6% del presupuesto de 2021 se destina a <i>Servicios públicos básicos</i>.') | safe }}</p>
                 </div>
                 <div class="col-md-7">
                   <img src="/static/assets/guidedvisit-2-1.{{ LANGUAGE_CODE }}.gif" class="img-responsive" alt="" />
@@ -90,14 +87,21 @@
                 <div class="col-md-5">
                   <p class="container-subtitle">{{ _('POLÍTICAS > Clic en partida concreta > ¿EN QUÉ SE GASTA?') | safe }}</p>
 
-                  <p>{{ _('Esas son las grandes cifras por áreas concretas, pero puedes seguir explorando cada una de ellas en detalle hasta llegar a información mucho más precisa. Por ejemplo, desde <a href="/es/politicas/16/bienestar-comunitario#view=functional&year=2021"><i>Bienestar comunitario</i></a> puedes pasar a consultar todas sus partidas en detalle, como por ejemplo <a href="/es/programas/1621/undefined#view=economic&year=2021"><i>Recogida de residuos</i></a>.') | safe }}
+                  <p>{{ _('Esas son las grandes cifras por áreas concretas, pero puedes seguir explorando cada una de ellas en detalle hasta llegar a información mucho más precisa. Por ejemplo, desde <a href="/es/politicas/16/bienestar-comunitario#view=functional&year=2021"><i>Bienestar comunitario</i></a> puedes pasar a consultar todas sus partidas en detalle, como por ejemplo <a href="/es/programas/1621/undefined#view=economic&year=2021"><i>Recogida de residuos</i></a>. En todas las tablas de la herramienta que encuentres, observa cómo lo gastado hasta el momento aparece siempre junto a lo presupuestado.') | safe }}</p>
+
                  
                 </div>
                 <div class="col-md-7">
-                  <img src="/static/assets/guidedvisit-2-2.{{ LANGUAGE_CODE }}.gif" class="img-responsive" alt="" />
+                  <!-- <img src="/static/assets/guidedvisit-2-2.{{ LANGUAGE_CODE }}.gif" class="img-responsive" alt="" /> -->
                   <!-- <video width="100%" height="auto" controls='true' autoplay muted loop>
-                    <source src="/static/assets/guidedvisit-2-2.{{ LANGUAGE_CODE }}.mp4" type="video/mp4">
+                    <source src="/static/assets/guidedvisit-2-2.{{ LANGUAGE_CODE }}-web.mp4" type="video/mp4">
+                    <source src="/static/assets/guidedvisit-2-2.{{ LANGUAGE_CODE }}-web.webm" type="video/webm">
                   </video> -->
+                  <!-- <picture>
+                    <source type="video/mp4" width="100%" height="auto" controls='true' autoplay muted loop srcset="/static/assets/guidedvisit-2-2.{{ LANGUAGE_CODE }}-web.mp4"> -->
+                    <!-- perhaps even an animated WebP fallback here as well -->
+                    <!-- <img src="/static/assets/guidedvisit-2-2.{{ LANGUAGE_CODE }}.gif" class="img-responsive" alt="" /> -->
+                  <!-- </picture> -->
                 </div>
               </div>
             </div>
@@ -108,7 +112,7 @@
               <div class="row visit-card">
                 <div class="col-md-5">
                   <p class="container-subtitle">{{ _('POLÍTICAS > INGRESOS') | safe }}</p>
-                  <h3 id="tambien-los-ingresos">{{ _('También los ingresos') }}</h3>
+                  <h3 id="tambien-los-ingresos">{{ _('También los ingresos') | safe }}</h3>
     
                   <p>{{ _('Esta web también incluye detalles sobre los ingresos. La <a href="/es/politicas#view=income&year=2021" target="_blank">visualización</a> muestra el reparto de los grandes bloques y cómo, por ejemplo, los <a href="/es/articulos/i/11/impuestos-sobre-el-capital#view=economic&year=2021" target="_blank"><i>impuestos sobre el capital</i></a> (recuadro naranja) son la mayor fuente de financiación del Ayuntamiento de Mollet del Vallès, seguidos por las <a href="/es/articulos/i/42/de-la-administracion-del-estado-(cap-4)#view=economic&year=2021" target="_blank"><i>transferencias de la Administración del Estado</i></a> y por las de <a href="/es/articulos/i/45/de-comunidades-autonomas-(cap-4)#view=economic&year=2021" target="_blank"><i>la Generalitat de Cataluña</i></a> (recuadros morados), todas ellas entidades encargadas de recaudar impuestos como el IVA y el IRPF.') | safe }}</p>
                 </div>
@@ -123,7 +127,7 @@
             <div class="visit-container">
               <div class="row visit-card">
                   <div class="col-md-12">
-                  <h3 id="mas-rapido-usa-el-buscador">{{ _('Más rápido: usa el buscador') }}</h3>
+                  <h3 id="mas-rapido-usa-el-buscador">{{ _('Más rápido: usa el buscador') | safe }}</h3>
     
                   <p>{{ _('Hasta ahora hemos estado navegando, arriba y abajo, para ir al detalle o descubrir los grandes números. Pero, si te interesa un asunto concreto, existe una opción mucho más directa: utilizar el buscador, que rastrea en los presupuestos y en las páginas de ayuda como ésta. Introduce, por ejemplo, la palabra <i>jardines</i>. La búsqueda te dará <a href="/es/busqueda?q=jardines" target="_blank">un resutado</a>: si pinchas en él podrás ver el presupuesto y los gastos realizados hasta la fecha relacionados con <a href="/es/programas/1710/Parques%20y%20jardines#view=economic&year=2021" target="_blank">parques y jardines</a> en el Ayuntamiento de Mollet del Vallès.') | safe }}</p>
                 </div>
@@ -135,7 +139,7 @@
               <div class="row visit-card">
                 <div class="col-md-12">
                   <p class="container-subtitle">{{ _('POLÍTICAS > Clic en partida concreta > ¿QUIÉN LO GASTA?') | safe }}</p>
-                  <h3 id="quien-lo-gasta">{{ _('¿Quién lo gasta?') }}</h3>
+                  <h3 id="quien-lo-gasta">{{ _('¿Quién lo gasta?') | safe  }}</h3>
     
                   <p>{{ _('Hasta ahora nos hemos centrado en la clasificación funcional o por programas, es decir, a qué se destina el dinero. Pero, en algunos casos, es interesante saber qué organismo es el encargado de la gestión. Por ejemplo, en el programa de <a href="/es/politicas/92/servicios-de-caracter-general#view=institutional" target="_blank"><i>servicios de carácter general</i></a> puedes ver, desglosado tras abrir el apartado del Consell, la parte que gestionan las diferentes áreas.') | safe }}</p>
                 </div>
@@ -151,11 +155,9 @@
               <div class="row visit-card">
                 <div class="col-md-5">
                   <p class="container-subtitle">{{ _('POLÍTICAS > Clic en partida concreta > ¿CÓMO SE GASTA?') | safe }}</p>
-                  <h3 id="como-se-gasta">{{ _('¿Cómo se gasta?') }}</h3>
+                  <h3 id="como-se-gasta">{{ _('¿Cómo se gasta?') | safe  }}</h3>
     
-                  <p>{{ _('La tercera pata de un presupuesto de gastos es la clasificación económica o, lo que es lo mismo, ¿cómo, por qué vía, se gasta el dinero? Es decir: este punto explica si se trata de gastos de personal, gastos en bienes y servicios, inversiones o transferencias a otras entidades. 
-                  <br/>  
-                  Por ejemplo, si prestamos atención al detalle del presupuesto de <a href="/es/politicas/15/vivienda-y-urbanismo#view=economic&year=2021" target="_blank"><i>vivienda y urbanismo</i></a> veremos que el área más grande, en color azul, es el pago de nóminas. La tabla inferior lo confirma: más de 1.700.000 €	 de los aproximadamente 4,5 millones de euros presupuestados en 2021 están destinados a los <i>gastos de personal</i>.') | safe }}</p>
+                  <p>{{ _('La tercera pata de un presupuesto de gastos es la clasificación económica o, lo que es lo mismo, ¿cómo, por qué vía, se gasta el dinero? Es decir: este punto explica si se trata de gastos de personal, gastos en bienes y servicios, inversiones o transferencias a otras entidades. <br/>Por ejemplo, si prestamos atención al detalle del presupuesto de <a href="/es/politicas/15/vivienda-y-urbanismo#view=economic&year=2021" target="_blank"><i>vivienda y urbanismo</i></a> veremos que el área más grande, en color azul, es el pago de nóminas. La tabla inferior lo confirma: más de 1.700.000 €	de los aproximadamente 4,5 millones de euros presupuestados en 2021 están destinados a los <i>gastos de personal</i>.') | safe }}</p>
                 </div>
     
                 <div class="col-md-7">
@@ -170,7 +172,7 @@
 
             <div class="row">
               <div class="col-md-10 col-md-offset-1 block-title">
-                <div data-icon="C" aria-hidden="true" class="icon-block">Lo que tú aportas</div>
+                <div data-icon="C" aria-hidden="true" class="icon-block">{{ _('Lo que tú aportas') | safe }}</div>
               </div>
             </div>
 
@@ -178,11 +180,9 @@
               <div class="row visit-card">
                 <div class="col-md-5">
                   <p class="container-subtitle">{{ _('LO QUE TÚ APORTAS') | safe }}</p>
-                  <h3 id="como-se-distribuyen-tus-impuestos">{{ _('¿Cómo se distribuyen tus impuestos?') }}</h3>
+                  <h3 id="como-se-distribuyen-tus-impuestos">{{ _('¿Cómo se distribuyen tus impuestos?') | safe }}</h3>
 
-                  <p>{{ _('Queremos que conozcas cómo se distribuye el dinero que aportas con tus impuestos. En la sección <a href="/es/recibo">Lo que tú aportas</a> hemos incorporado una sencilla aplicación para que, indicando el valor catastral de tu vivienda habitual y otros campos, puedas consultar de forma aproximada cómo se distribuye la carga fiscal que aportas como contribuyente. 
-                  <br/>  
-                  Por ejemplo, si el valor de tu vivienda habitual es alrededor de 70.000€, no dispones de vivienda adicional, y tienes un vehículo pequeño, calculamos que aportas un poco más de 790€ al Ayuntamiento de Mollet del Vallès, y te mostramos cómo se distribuyen en políticas como <i>Bienestar comunitario</i> (unos 138€) o <i>Educación</i> (unos 131€).') | safe }}</p>
+                  <p>{{ _('Queremos que conozcas cómo se distribuye el dinero que aportas con tus impuestos. En la sección <a href="/es/recibo">Lo que tú aportas</a> hemos incorporado una sencilla aplicación para que, indicando el valor catastral de tu vivienda habitual y otros campos, puedas consultar de forma aproximada cómo se distribuye la carga fiscal que aportas como contribuyente. <br/>Por ejemplo, si el valor de tu vivienda habitual es alrededor de 70.000€, no dispones de vivienda adicional, y tienes un vehículo pequeño, calculamos que aportas un poco más de 790€ al Ayuntamiento de Mollet del Vallès, y te mostramos cómo se distribuyen en políticas como <i>Bienestar comunitario</i> (unos 138€) o <i>Educación</i> (unos 131€).') | safe }}</p>
                 </div>
 
                 <div class="col-md-7">
@@ -197,7 +197,7 @@
 
             <div class="row">
               <div class="col-md-10 col-md-offset-1 block-title">
-                <div data-icon="/54" aria-hidden="true" class="icon-block glossary">¿Qué significa...?</div>
+                <div data-icon="/54" aria-hidden="true" class="icon-block glossary">{{ _('¿Qué significa...?') | safe }}</div>
               </div>
             </div>
 
@@ -205,7 +205,7 @@
               <div class="row visit-card">
                 <div class="col-md-12">
                   <p class="container-subtitle">{{ _('¿QUÉ SIGNIFICA...?') | safe }}</p>
-                  <h3 id="si-tienes-dudas-consulta-el-glosario">{{ _('Si tienes dudas, consulta el glosario') }}</h3>
+                  <h3 id="si-tienes-dudas-consulta-el-glosario">{{ _('Si tienes dudas, consulta el glosario') | safe }}</h3>
 
                   <p>{{ _('Conceptos como ahorro, tipos de clasificación del presupuesto (según queramos poner el foco en para qué se gasta, quién lo gasta o en qué se gasta) y definiciones de los principales impuestos están en el <a href="/es/glosario?page=1" target="_blank">glosario</a>. Para que no te queden dudas.') | safe }}</p>
                 </div>

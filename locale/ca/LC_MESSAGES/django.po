@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-03-11 17:16+0100\n"
-"PO-Revision-Date: 2021-04-29 02:16+0200\n"
+"PO-Revision-Date: 2021-05-26 12:44+0200\n"
 "Last-Translator: David Cabo <david@civio.es>\n"
 "Language-Team: \n"
 "Language: ca\n"
@@ -63,7 +63,7 @@ msgstr "Perquè et facis una idea general dels ingressos i les despeses de l'Aju
 # Tax calculator
 #
 msgid "VIVIENDA HABITUAL"
-msgstr "HABITATGE HABITUAL"
+msgstr "HABITATGE HABITUALLLLL"
 
 msgid "VIVIENDA ADICIONAL"
 msgstr "HABITATGE ADDICIONAL"
@@ -178,3 +178,103 @@ msgstr "Domicili particular, ingressos anuals inferiors a 11.951,59€ (1,5 vega
 
 msgid "Impuesto a vehículos motorizados"
 msgstr "Impost vehicles tracció mecànica"
+
+#
+# Guided visit
+#
+#: templates/guided_visit/index.html
+msgid "El objetivo de la página de presupuestos del Ayuntamiento de Mollet del Vallès es que cualquier ciudadano sea capaz de encontrar, a unos pocos clics, de forma visual y sin tener que revisar páginas y páginas de tablas, cualquier línea de las cuentas de los últimos años."
+msgstr "L’objectiu de la pàgina de pressupostos de l’Ajuntament de Mollet del Vallès és que qualsevol ciutadà o ciutadana pugui trobar, a uns pocs clics, de forma visual i sense haver de revisar pàgines i pàgines de xifres, qualsevol línia dels comptes dels darrers anys."
+
+msgid "Si es tu primera vez y no sabes por dónde empezar, te acompañamos en un primer paseo."
+msgstr "Si és la teva primera vegada i no saps per on començar, t'acompanyem al teu primer passeig."
+
+msgid "Visión global"
+msgstr "Visió global"
+
+msgid "VISIÓN GLOBAL > INGRESOS Y GASTOS"
+msgstr "VISIÓ GLOBAL> INGRESSOS I DESPESES"
+
+msgid "No solo lo presupuestado, también lo gastado"
+msgstr "No només el pressupostat, també el gastat"
+
+msgid "Desde <a href=\"/es/\" target=\"_blank\">la portada</a> puedes acceder a la <a href=\"/es/resumen\" target=\"_blank\">visión global</a> de los presupuestos para tener una idea general sobre el recorrido de tus impuestos. <br/>En la visualización de ingresos y gastos se muestra de forma gráfica no solo el reparto de los presupuestos, sino también el estado de su ejecución mensual. Es decir, puedes saber cuánto se ha gastado de cada partida hasta la fecha de actualización. Para ello, las franjas de color más oscuras representan cuánto se ha ingresado o gastado, por el momento, del total previsto en los presupuestos (franjas más claras rayadas)."
+msgstr "Des de <a href=\"/ca/\" target=\"_blank\">la portada</a> pots accedir a la <a href=\"/ca/resumen\" target=\"_blank\">visió global</a> dels pressupostos per tenir una idea general sobre el recorregut dels teus impostos.<br/>A la visualització d'ingressos i despeses es mostra de forma gràfica no només el repartiment dels pressupostos, sinó també l'estat de la seva execució mensual. És a dir, pots saber quant s'ha gastat de cada partida fins a la data d'actualització. Les franges de colors més foscos representen quant s'ha ingressat o gastat, de moment, del total previst als pressupostos (les franges més clares ratllades)."
+
+msgid "En este y en todos los gráficos que encuentres en la página de presupestos puedes hacer clic en cualquier área que te interese y explorar sus partidas con mucho mayor detalle, entrando así en el siguiente bloque de <a href=\"/es/politicas#view=income&year=2021\" target=\"_blank\">políticas concretas</a>."
+msgstr "En aquest i en tots els gràfics que trobis a la pàgina de pressupostos pots fer clic a qualsevol àrea que t'interessi i explorar les seves partides amb molt més detall, entrant així en el següent bloc de <a href=\"/ca/politicas#view=income&year=2021\" target=\"_blank\">polítiques concretes</a>."
+
+msgid "Políticas"
+msgstr "Polítiques"
+
+msgid "POLÍTICAS > ¿EN QUÉ SE GASTA?"
+msgstr "POLÍTIQUES > EN QUÈ ES GASTA?"
+
+msgid "De las grandes cifras al detalle"
+msgstr "De les grans xifres al detall"
+
+msgid "Desde <a href=\"/es/\" target=\"_blank\">la portada</a> o el menú superior también puedes acceder a la página de <a href=\"/es/politicas#view=functional&year=2021\" target=\"_blank\">políticas de gasto</a>, en la que, de un solo vistazo, puedes ver cómo se reparte el presupuesto y cuáles son los grandes bloques del Ayuntamiento de Mollet del Vallès. <br/>Si te fijas en los colores, verás que están agrupados por tipos básicos en la barra superior y que, por ejemplo, el 35,6% del presupuesto de 2021 se destina a <i>Servicios públicos básicos</i>."
+msgstr "Des de <a href=\"/ca/\" target=\"_blank\">la portada</a> o el menú superior també pots accedir a la pàgina de <a href=\"/ca/politicas#view=functional&year=2021\" target=\"_blank\">polítiques de despesa</a>, en la qual, d'un sol cop d'ull, pots veure com es reparteix el pressupost i quins són els grans blocs de l'Ajuntament de Mollet del Vallès.<br/> Si et fixes en els colors, veuràs que estan agrupats a la barra superior i que, per exemple, el 35,6% el pressupost de 2021 es destina a <i>Serveis públics bàsics</i>."
+
+msgid "POLÍTICAS > Clic en partida concreta > ¿EN QUÉ SE GASTA?"
+msgstr "POLÍTIQUES> Clic a partida concreta> EN QUÈ ES GASTA?"
+
+msgid "Esas son las grandes cifras por áreas concretas, pero puedes seguir explorando cada una de ellas en detalle hasta llegar a información mucho más precisa. Por ejemplo, desde <a href=\"/es/politicas/16/bienestar-comunitario#view=functional&year=2021\"><i>Bienestar comunitario</i></a> puedes pasar a consultar todas sus partidas en detalle, como por ejemplo <a href=\"/es/programas/1621/undefined#view=economic&year=2021\"><i>Recogida de residuos</i></a>. En todas las tablas de la herramienta que encuentres, observa cómo lo gastado hasta el momento aparece siempre junto a lo presupuestado."
+msgstr "Aquestes són les grans xifres per àrees concretes, però pots seguir explorant cadascuna d'elles en detall fins a arribar a informació molt més precisa. Per exemple, des de <a href=\"/ca/politicas/16/bienestar-comunitario#view=functional&year=2021\"><i>Benestar comunitari</i></a> pots passar a consultar totes les seves partides en detall, com ara <a href=\"/ca/programas/1621/undefined#view=economic&year=2021\"><i>Recollida de residus</i></a>. A totes les taules de l'eina que trobis, observa com el gastat fins al moment apareix sempre al costat del pressupostat."
+
+msgid "POLÍTICAS > INGRESOS"
+msgstr "POLÍTIQUES > INGRESSOS"
+
+msgid "También los ingresos"
+msgstr "També els ingressos"
+
+msgid "Esta web también incluye detalles sobre los ingresos. La <a href=\"/es/politicas#view=income&year=2021\" target=\"_blank\">visualización</a> muestra el reparto de los grandes bloques y cómo, por ejemplo, los <a href=\"/es/articulos/i/11/impuestos-sobre-el-capital#view=economic&year=2021\" target=\"_blank\"><i>impuestos sobre el capital</i></a> (recuadro naranja) son la mayor fuente de financiación del Ayuntamiento de Mollet del Vallès, seguidos por las <a href=\"/es/articulos/i/42/de-la-administracion-del-estado-(cap-4)#view=economic&year=2021\" target=\"_blank\"><i>transferencias de la Administración del Estado</i></a> y por las de <a href=\"/es/articulos/i/45/de-comunidades-autonomas-(cap-4)#view=economic&year=2021\" target=\"_blank\"><i>la Generalitat de Cataluña</i></a> (recuadros morados), todas ellas entidades encargadas de recaudar impuestos como el IVA y el IRPF."
+msgstr "Aquesta web també inclou detalls sobre les partides d'ingressos. La <a href=\"/ca/politicas#view=income&year=2021\" target=\"_blank\">visualització</a> mostra el repartiment dels grans blocs i com, per exemple, <a href=\"/ca/articulos/i/11/impuestos-sobre-el-capital#view=economic&year=2021\" target=\"_blank\"><i>els impostos sobre el capital</i></a> (requadre taronja) són la font més important de finançament de l'Ajuntament de Mollet del Vallès, seguides de les <a href=\"/ca/articulos/i/42/de-la-administracion-del-estado-(cap-4)#view=economic&year=2021\" target=\"_blank\"><i>transferències de l'Administració de l'Estat</i></a> i de les de <a href=\"/ca/articulos/i/45/de-comunidades-autonomas-(cap-4)#view=economic&year=2021\" target=\"_blank\"><i>la Generalitat de Catalunya</i></a> (requadres morats), totes elles entitats encarregades de recaptar impostos com l'IVA i l'IRPF."
+
+msgid "Más rápido: usa el buscador"
+msgstr "Més ràpid: usa el cercador"
+
+msgid "Hasta ahora hemos estado navegando, arriba y abajo, para ir al detalle o descubrir los grandes números. Pero, si te interesa un asunto concreto, existe una opción mucho más directa: utilizar el buscador, que rastrea en los presupuestos y en las páginas de ayuda como ésta. Introduce, por ejemplo, la palabra <i>jardines</i>. La búsqueda te dará <a href=\"/es/busqueda?q=jardines\" target=\"_blank\">un resutado</a>: si pinchas en él podrás ver el presupuesto y los gastos realizados hasta la fecha relacionados con <a href=\"/es/programas/1710/Parques%20y%20jardines#view=economic&year=2021\" target=\"_blank\">parques y jardines</a> en el Ayuntamiento de Mollet del Vallès."
+msgstr "Fins ara, hem estat navegant, amunt i avall, per anar al detall o descobrir les grans xifres. Però, si t'interessa un assumpte concret, hi ha una opció molt més directa: utilitzar el cercador, que rastreja els pressupostos. Introdueix, per exemple, la paraula <i>jardins</i>. Et donarà a href=\"/ca/busqueda?q=jardins\" target=\"_blank\">1 resultat</a>: si punxes en ell podràs veure el pressupost i les despeses realitzades fins a la data relacionats amb <a href=\"/ca/programas/1710/Parques%20y%20jardines#view=economic&year=2021\" target=\"_blank\">parcs i jardins</a> a l'Ajuntament de Mollet del Vallès."
+
+msgid "POLÍTICAS > Clic en partida concreta > ¿QUIÉN LO GASTA?"
+msgstr "POLÍTIQUES> Clic a partida concreta> QUI GASTA?"
+
+msgid "¿Quién lo gasta?"
+msgstr "Qui ho gasta?"
+
+msgid "Hasta ahora nos hemos centrado en la clasificación funcional o por programas, es decir, a qué se destina el dinero. Pero, en algunos casos, es interesante saber qué organismo es el encargado de la gestión. Por ejemplo, en el programa de <a href=\"/es/politicas/92/servicios-de-caracter-general#view=institutional\" target=\"_blank\"><i>servicios de carácter general</i></a> puedes ver, desglosado tras abrir el apartado del Consell, la parte que gestionan las diferentes áreas."
+msgstr "Fins ara ens hem centrat en la classificació funcional o per programes, és a dir, a què es destinen els diners. Però, en alguns casos, és interessant saber quin organisme és l'encarregat de la gestió. Per exemple, en el programa de <a href=\"/ca/politicas/92/servicios-de-caracter-general#view=institutional\" target=\"_blank\"><i>serveis de caràcter general</i></a> pots veure, desglossat després d'obrir l'apartat de Consell, la part que gestionen les diferents àrees."
+
+msgid "POLÍTICAS > Clic en partida concreta > ¿CÓMO SE GASTA?"
+msgstr "POLÍTIQUES> Clic a partida concreta> COM ES GASTA?"
+
+msgid "¿Cómo se gasta?"
+msgstr "Com es gasta?"
+
+msgid "La tercera pata de un presupuesto de gastos es la clasificación económica o, lo que es lo mismo, ¿cómo, por qué vía, se gasta el dinero? Es decir: este punto explica si se trata de gastos de personal, gastos en bienes y servicios, inversiones o transferencias a otras entidades. <br/>Por ejemplo, si prestamos atención al detalle del presupuesto de <a href=\"/es/politicas/15/vivienda-y-urbanismo#view=economic&year=2021\" target=\"_blank\"><i>vivienda y urbanismo</i></a> veremos que el área más grande, en color azul, es el pago de nóminas. La tabla inferior lo confirma: más de 1.700.000 €\tde los aproximadamente 4,5 millones de euros presupuestados en 2021 están destinados a los <i>gastos de personal</i>."
+msgstr "La tercera pota d'un pressupost de despeses és la classificació econòmica o, cosa que és el mateix, ¿com es gasten els diners? És a dir: si es tracta de despeses de personal, en béns i serveis, inversions o transferències a altres entitats. <br/>Per exemple, si ens fixem al detall del pressupost <a href=\"/ca/politicas/15/vivienda-y-urbanismo#view=economic&year=2021\" target=\"_blank\"><i>d'habitatge i urbanisme</i></a> veurem que l'àrea més gran, en color blau, és el pagament de nòmines. La taula inferior ho confirma: més d'1.700.000 € dels aproximadament 4,5 milions d'euros pressupostats el 2021 estan destinats a les <i>despeses de personal</i>."
+
+msgid "Lo que tú aportas"
+msgstr "El que tu aportes"
+
+msgid "LO QUE TÚ APORTAS"
+msgstr "EL QUE TU APORTES"
+
+msgid "¿Cómo se distribuyen tus impuestos?"
+msgstr "Com es distribueixen els teus impostos?"
+
+msgid "Queremos que conozcas cómo se distribuye el dinero que aportas con tus impuestos. En la sección <a href=\"/es/recibo\">Lo que tú aportas</a> hemos incorporado una sencilla aplicación para que, indicando el valor catastral de tu vivienda habitual y otros campos, puedas consultar de forma aproximada cómo se distribuye la carga fiscal que aportas como contribuyente. <br/>Por ejemplo, si el valor de tu vivienda habitual es alrededor de 70.000€, no dispones de vivienda adicional, y tienes un vehículo pequeño, calculamos que aportas un poco más de 790€ al Ayuntamiento de Mollet del Vallès, y te mostramos cómo se distribuyen en políticas como <i>Bienestar comunitario</i> (unos 138€) o <i>Educación</i> (unos 131€)."
+msgstr "Volem que coneguis com es distribueixen els diners que aportes amb els teus impostos. A la secció <a href=\"/ca/recibo\">El que tu aportes</a> hem incorporat una senzilla aplicació perquè, indicant el valor cadastral del teu habitatge habitual i altres camps, puguis consultar de forma aproximada com es distribueix la càrrega fiscal que aportes com a contribuent. <br/>Per exemple, si el valor del teu habitatge habitual és al voltant de 70.000 €, no disposes d'habitatge addicional, i tens un vehicle petit, calculem que aportes una mica més de 790 € a l'Ajuntament de Mollet del Vallès, i et mostrem com es distribueixen en polítiques com <i>Benestar comunitari</i> (uns 138 €) o <i>Educació</i> (uns 131 €)."
+
+msgid "¿Qué significa...?"
+msgstr "Què vol dir...?"
+
+msgid "¿QUÉ SIGNIFICA...?"
+msgstr "QUÈ VOL DIR ...?"
+
+msgid "Si tienes dudas, consulta el glosario"
+msgstr "Si tens dubtes, consulta el glossari"
+
+msgid "Conceptos como ahorro, tipos de clasificación del presupuesto (según queramos poner el foco en para qué se gasta, quién lo gasta o en qué se gasta) y definiciones de los principales impuestos están en el <a href=\"/es/glosario?page=1\" target=\"_blank\">glosario</a>. Para que no te queden dudas."
+msgstr "Conceptes com estalvi, tipus de classificació del pressupost (segons vulguem posar el focus en què es gasta, qui el gasta i com es gasta) i definicions dels principals impostos són al <a href=\"/ca/glosario?page=1\" target=\"_blank\">glossari</a>. Perquè no et quedin dubtes."
