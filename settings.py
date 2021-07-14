@@ -102,7 +102,7 @@ FACEBOOK_ID = ''
 
 # Google Analytics ID. Default: ''
 # In order to get the ID create a Google Analytics Acount in https://analytics.google.com/analytics/web/
-ANALYTICS_ID = 'G-18FC79YG09'
+ANALYTICS_ID = 'UA-28946840-52'
 
 # Setup Data Source Budget link
 DATA_SOURCE_BUDGET = 'https://transparencia.molletvalles.cat/gestio-economica-comptable-pressupostaria-i-patrimonial/pressupost-ajuntament/cat/30'
