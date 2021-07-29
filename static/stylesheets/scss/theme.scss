@@ -1,19 +1,4 @@
 @import "theme-variables";
-
-/* ------------------------------ WELCOME PAGE ------------------------------ */
-
-
-@media (min-width: 769px) {
-  .home-content .options {
-    .container .option {
-      max-width: 33.33%;
-    }
-
-    .option:nth-child(odd) {
-      clear:unset;
-    }
-  }
-}
   
 /* --------------------------------- HEADER --------------------------------- */
 
