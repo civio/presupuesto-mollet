@@ -1,1 +1,2 @@
 from mollet_budget_loader import MolletBudgetLoader
+from mollet_payments_loader import MolletPaymentsLoader
