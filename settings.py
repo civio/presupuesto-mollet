@@ -164,7 +164,7 @@ OVERVIEW_INCOME_NODES = [
                             'link_id': '11'
                           },
                           {
-                            'nodes': [['11', '112'], ['11', '115'], ['11', '116']],
+                            'nodes': [['11', '112'], ['11', '116']],
                             'label.ca': 'Resta impostos directes',
                             'label.es': 'Resto de impuestos directos',
                             'link_id': '11'
