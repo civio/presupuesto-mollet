@@ -167,3 +167,6 @@
 9,3,3,1,Edificis administratius
 9,3,4,0,Tresoreria
 9,3,4,1,Gestió del deute
+#
+# See civio/presupuesto-management#1167
+i,c,,,(Diverses àrees)

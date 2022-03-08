@@ -15,8 +15,6 @@ class MolletPaymentsLoader(PaymentsLoader):
         description = line[8].strip()
         payee = line[7].strip()
 
-        # Get the payee name and clean it up a bit, as some non-ASCII characters are messed up.
-
         return {
             'area': policy,
             'fc_code': None,
