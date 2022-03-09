@@ -13,7 +13,13 @@ class MolletPaymentsLoader(PaymentsLoader):
         policy = Budget.objects.get_all_descriptions(budget.entity)['functional'][policy_id]
 
         description = line[8].strip()
+
+        # Flag items as anonymized or not, so they don't show in the list of biggest providers
         payee = line[7].strip()
+        anonymized = False
+        if "preu just i interessos expropiació" in description:
+            payee = ('Anonimitzat' if budget.entity_id == 1 else 'Anonimizado')
+            anonymized = True
 
         return {
             'area': policy,
@@ -23,6 +29,7 @@ class MolletPaymentsLoader(PaymentsLoader):
             'date': None,
             'payee': payee,
             'payee_fiscal_id': '',
+            'anonymized': anonymized,
             'description': description + ' (' + str(budget.year) + ')',
             'amount': self._read_english_number(line[2]),
         }
