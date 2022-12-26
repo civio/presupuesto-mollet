@@ -9,7 +9,8 @@ import re
 class MolletPaymentsLoader(PaymentsLoader):
     # Parse an input line into fields
     def parse_item(self, budget, line):
-        policy_id = line[6][8:10]
+        full_code = line[6] if line[6]!='' else 'Multiaplicació'
+        policy_id = full_code[8:10]
         policy = Budget.objects.get_all_descriptions(budget.entity)['functional'][policy_id]
 
         description = line[8].strip()
