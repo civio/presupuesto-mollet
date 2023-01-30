@@ -31,6 +31,6 @@ class MolletPaymentsLoader(PaymentsLoader):
             'payee': payee,
             'payee_fiscal_id': '',
             'anonymized': anonymized,
-            'description': description + ' (' + str(budget.year) + ')',
+            'description': 'Factura ' + line[1],
             'amount': self._read_english_number(line[2]),
         }
