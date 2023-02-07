@@ -55,14 +55,17 @@
 1,5,2,3,Oficina local de vivienda
 1,5,3,0,Vías públicas y movilidad
 1,5,3,1,Acceso a nucleos de población
+1,5,3,2,Pavimentación de vías públicas
 1,5,3,3,Brigada de obras y mantenimiento
 1,5,5,0,Mantenimiento del espacio público
 1,6,0,0,Alcantarillado
 1,6,1,0,Abastecimiento de aguas
 1,6,1,2,Mantenimiento del ciclo del agua
 1,6,2,1,Recogida de residuos
+1,6,2,2,Gestión de residuos sólidos urbanos
 1,6,2,3,Tratamiento de residuos
 1,6,3,0,Limpieza viaria
+1,6,4,0,Cementerios y servicios funerarios
 1,6,5,0,Alumbrado público
 1,6,5,1,Proyecto 50-50
 1,7,0,0,Servicios generales de justicia ambiental y paisaje urbano

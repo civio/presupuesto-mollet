@@ -55,14 +55,17 @@
 1,5,2,3,Oficina local d'habitatge
 1,5,3,0,Vies públiques i mobilitat
 1,5,3,1,Accés a nuclis de població
+1,5,3,2,Pavimentació de vies públiques
 1,5,3,3,Brigada d'obres i manteniments
 1,5,5,0,Manteniment de l'espai públic
 1,6,0,0,Clavegueram
 1,6,1,0,Proveïment d'aigües
 1,6,1,2,Manteniment del clicle de l'aigua
 1,6,2,1,Recollida de residus
+1,6,2,2,Gestió de residus sòlids urbans
 1,6,2,3,Tractament de residus
 1,6,3,0,Neteja viària
+1,6,4,0,Cementiris i serveis funeraris
 1,6,5,0,Enllumenat públic
 1,6,5,1,Projecte 50-50
 1,7,0,0,Serveis generals de justícia ambiental i paisatge urbà
