@@ -16,9 +16,6 @@ class MolletBudgetLoader(SimpleBudgetLoader):
             # We got 4- or 5- digit functional codes as input, so we normalize them at 4-
             fc_code = line[2].strip()[:4]
 
-            # XXX: For years previous to 2016 we WILL check whether we need to amend the programme code
-            year = re.search('municipio/(\d+)/', filename).group(1)
-
             # Economic code (5 digits)
             # Item numbers are the last two digits from the economic codes (fourth and fifth digit)
             full_ec_code = line[3]
