@@ -96,10 +96,6 @@ LANGUAGES = (
   ('es', 'Castellano')
 )
 
-# Facebook Aplication ID used in social_sharing temaplate. Default: ''
-# In order to get the ID create an app in https://developers.facebook.com/
-FACEBOOK_ID = ''
-
 # Google Analytics ID. Default: ''
 # In order to get the ID create a Google Analytics Acount in https://analytics.google.com/analytics/web/
 ANALYTICS_ID = 'UA-28946840-52'
