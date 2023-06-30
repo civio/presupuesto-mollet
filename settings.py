@@ -96,9 +96,8 @@ LANGUAGES = (
   ('es', 'Castellano')
 )
 
-# Google Analytics ID. Default: ''
-# In order to get the ID create a Google Analytics Acount in https://analytics.google.com/analytics/web/
-ANALYTICS_ID = 'UA-28946840-52'
+# Plausible data domain. Default: ''
+PLAUSIBLE_DOMAIN = 'menorca.dondevanmisimpuestos.es'
 
 # Setup Data Source Budget link
 DATA_SOURCE_BUDGET = 'https://transparencia.molletvalles.cat/gestio-economica-comptable-pressupostaria-i-patrimonial/pressupost-ajuntament/cat/30'
