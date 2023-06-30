@@ -97,7 +97,7 @@ LANGUAGES = (
 )
 
 # Plausible data domain. Default: ''
-PLAUSIBLE_DOMAIN = 'menorca.dondevanmisimpuestos.es'
+PLAUSIBLE_DOMAIN = 'mollet.dondevanmisimpuestos.es'
 
 # Setup Data Source Budget link
 DATA_SOURCE_BUDGET = 'https://transparencia.molletvalles.cat/gestio-economica-comptable-pressupostaria-i-patrimonial/pressupost-ajuntament/cat/30'
