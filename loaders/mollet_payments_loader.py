@@ -9,8 +9,12 @@ import re
 class MolletPaymentsLoader(PaymentsLoader):
     # Parse an input line into fields
     def parse_item(self, budget, line):
-        full_code = line[6] if line[6]!='' else 'Multiaplicació'
-        policy_id = full_code[8:10]
+        full_code = line[6]
+        # See civio/presupuesto-management#1167 and #1202
+        if full_code=='' or full_code=='Multiaplicació':
+            policy_id = '99'
+        else:
+            policy_id = full_code[8:10]
         policy = Budget.objects.get_all_descriptions(budget.entity)['functional'][policy_id]
 
 
