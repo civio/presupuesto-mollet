@@ -9,6 +9,7 @@
 # Nota: los presupuestos de un año X se ajustan con el índice de la inflación del año anterior.
 # Por tanto el índice del año actual no se usa. De hecho sólo se conoce cuando termina el año.
 #
+2014,0.1
 2015,-0.2
 2016,0.1
 2017,2.2
