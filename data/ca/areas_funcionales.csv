@@ -41,6 +41,7 @@
 1,3,3,0,Unitat de trànsit i mobilitat segura
 1,3,3,1,Educació viària
 1,3,3,2,Ordenació del tràfic
+1,3,4,0,Movilitat
 1,3,4,1,Movilitat
 1,3,4,2,Pla de mobilitat
 1,3,4,3,Pla local bicicleta
@@ -52,6 +53,7 @@
 1,5,1,1,Gestió urbanística
 1,5,1,5,Serveis generals planificació territorial estratègica
 1,5,2,0,Habitatge
+1,5,2,1,Promoció i gestió d'habitatge de protecció pública
 1,5,2,3,Oficina local d'habitatge
 1,5,3,0,Vies públiques i mobilitat
 1,5,3,1,Accés a nuclis de població
@@ -61,6 +63,7 @@
 1,6,0,0,Clavegueram
 1,6,1,0,Proveïment d'aigües
 1,6,1,2,Manteniment del clicle de l'aigua
+1,6,2,0,Recollida de residus
 1,6,2,1,Recollida de residus
 1,6,2,2,Gestió de residus sòlids urbans
 1,6,2,3,Tractament de residus
@@ -87,11 +90,13 @@
 2,3,1,7,Acció veïnal
 2,3,1,8,Dinamització gent gran
 2,3,1,9,Pla local de civisme
+2,4,1,0,Plans d'ocupació municipals (PIVEM)
 2,4,1,1,EMFO S.L.
 2,4,1,2,Serveis generals dinamització econòmica
 2,4,1,3,Projectes Europeus
 2,4,1,5,Projecte Economia Circular (Mollet Hub)
 2,4,1,6,Consell Economic i Social
+3,1,0,0,Serveis generals de sanitat
 3,1,1,0,Serveis generals de sanitat
 3,1,1,1,"Serveis generals de desinfecció, desinsectació i desratització"
 3,1,1,2,Recollida animals domèstics
@@ -99,6 +104,7 @@
 3,1,3,0,Respecte i benestar animal
 3,2,0,0,Serveis generals educació
 3,2,0,1,Institut Municipal d'Educació
+3,2,1,0,Escola infantil i primaria
 3,2,3,0,Escoles
 3,2,3,1,Institut Municipal de Discapacitats
 3,2,7,1,Promoció juvenil
@@ -117,6 +123,7 @@
 3,3,4,4,Normalització lingüística
 3,3,4,5,Promoció cultural
 3,3,4,6,Programa Arts i Escena
+3,3,7,0,Instal·lacions i ocupació del temps de lleure
 3,3,8,0,Festes
 3,4,0,0,Serveis generals esports
 3,4,1,0,Promoció esportiva
@@ -124,6 +131,7 @@
 3,4,1,2,Ciudat Europea de l'Esport
 3,4,2,0,Instal·lacions esportives
 4,2,2,0,Promoció industrial
+4,2,5,0,Producció d'energia
 4,3,1,1,Activitats firals
 4,3,1,2,MercaMollet S.L.
 4,3,1,4,Pla integral comercial
@@ -164,6 +172,7 @@
 9,2,9,0,Imprevistos i funcions no classificades
 9,2,9,1,Despeses generals
 9,3,1,0,Serveis generals d'economia
+9,3,1,4,Intervenció
 9,3,1,5,Intervenció
 9,3,2,0,Gestió tributària
 9,3,3,0,Gestió del patrimoni
