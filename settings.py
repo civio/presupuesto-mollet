@@ -57,9 +57,6 @@ SHOW_GUIDED_VISIT = True
 # Important: insitutional codes must be consistent along the years, see CONSISTENT_INSTITUTIONAL_CODES.
 # SHOW_GLOBAL_INSTITUTIONAL_TREEMAP  = True
 
-# Show an extra tab with funding breakdown (only applicable to some budgets). Default: False.
-# SHOW_FUNDING_TAB = True
-
 # Show breadcrumbs in policies. Default: False.
 # SHOW_BREADCRUMBS = True
 
