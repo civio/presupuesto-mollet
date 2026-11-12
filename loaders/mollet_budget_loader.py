@@ -40,7 +40,7 @@ class MolletBudgetLoader(SimpleBudgetLoader):
                 'ec_code': ec_code,
                 'ic_code': ic_code,
                 'item_number': item_number,
-                'description': description.decode('utf-8'),
+                'description': description,
                 'amount': amount
             }
 
